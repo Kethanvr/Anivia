@@ -1,7 +1,7 @@
 This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
  restricted \write18 enabled.
 entering extended mode
-(/data/Documents/anivia/02_inventor_privilege_application.tex
+(./02_inventor_privilege_application.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
@@ -46,18 +46,16 @@ Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
 (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
 (/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1phv.fd)
 (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
-(/data/Documents/anivia/latex_build/02_inventor_privilege_application.aux)
+(latex_build/02_inventor_privilege_application.aux)
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
-(/data/Documents/anivia/latex_build/02_inventor_privilege_application.out)
-(/data/Documents/anivia/latex_build/02_inventor_privilege_application.out)
+(latex_build/02_inventor_privilege_application.out)
+(latex_build/02_inventor_privilege_application.out)
 (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg) [1{/var/lib/texm
 f/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/d
-vips/base/8r.enc}]
-(/data/Documents/anivia/latex_build/02_inventor_privilege_application.aux) )</u
-sr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/tex
-live/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on /data/Documents/anivia/latex_build/02_inventor_privilege_appl
-ication.pdf (1 page, 23366 bytes).
-Transcript written on /data/Documents/anivia/latex_build/02_inventor_privilege_
-application.log.
+vips/base/8r.enc}] (latex_build/02_inventor_privilege_application.aux) )</usr/s
+hare/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
+Output written on latex_build/02_inventor_privilege_application.pdf (1 page, 24
+000 bytes).
+Transcript written on latex_build/02_inventor_privilege_application.log.

@@ -1,7 +1,7 @@
 This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
  restricted \write18 enabled.
 entering extended mode
-(/data/Documents/anivia/03_patent_specification_original_pdf.tex
+(./03_patent_specification_original_pdf.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
@@ -47,17 +47,16 @@ Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
 (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
 (/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1phv.fd)
 (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
-(/data/Documents/anivia/latex_build/03_patent_specification_original_pdf.aux)
+(latex_build/03_patent_specification_original_pdf.aux)
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
-(/data/Documents/anivia/latex_build/03_patent_specification_original_pdf.out)
-(/data/Documents/anivia/latex_build/03_patent_specification_original_pdf.out)
-[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-
-dist/fonts/enc/dvips/base/8r.enc}] [2]
-(/data/Documents/anivia/latex_build/03_patent_specification_original_pdf.aux) )
-</usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/
-texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on /data/Documents/anivia/latex_build/03_patent_specification_or
-iginal_pdf.pdf (2 pages, 31562 bytes).
-Transcript written on /data/Documents/anivia/latex_build/03_patent_specificatio
-n_original_pdf.log.
+(latex_build/03_patent_specification_original_pdf.out)
+(latex_build/03_patent_specification_original_pdf.out) [1{/var/lib/texmf/fonts/
+map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/bas
+e/8r.enc}] [2] [3] (latex_build/03_patent_specification_original_pdf.aux) )</us
+r/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on latex_build/03_patent_specification_original_pdf.pdf (3 pages
+, 43144 bytes).
+Transcript written on latex_build/03_patent_specification_original_pdf.log.

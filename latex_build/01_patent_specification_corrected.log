@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  7 DEC 2026 23:04
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  7 DEC 2026 23:43
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -391,56 +391,57 @@ Package hyperref Info: Link coloring OFF on input line 18.
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-di
 st/fonts/enc/dvips/base/8r.enc}] [2]
-Underfull \hbox (badness 1082) in paragraph at lines 71--72
+Underfull \hbox (badness 1082) in paragraph at lines 84--85
 []\T1/phv/m/n/10.95 (+20) Visual di-ag-nos-tics and lo-cal-ized own-er-ship pa-
 ram-e-ters are de-ployed via a 0.96-inch
  []
 
-LaTeX Font Info:    Trying to load font information for TS1+phv on input line 8
-0.
-(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1phv.fd
+[3]
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 9
+3.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1phv.fd
 File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
 )
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `phv' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [3] [4]
-<docs/figures/anivia-sheet-1.jpeg, id=27, 617.30624pt x 679.03688pt>
+ [4] [5]
+<docs/figures/anivia-sheet-1.jpeg, id=31, 617.30624pt x 679.03688pt>
 File: docs/figures/anivia-sheet-1.jpeg Graphic file (type jpg)
 <use docs/figures/anivia-sheet-1.jpeg>
-Package pdftex.def Info: docs/figures/anivia-sheet-1.jpeg  used on input line 8
-9.
+Package pdftex.def Info: docs/figures/anivia-sheet-1.jpeg  used on input line 1
+02.
 (pdftex.def)             Requested size: 416.73909pt x 458.41301pt.
- [5 <./docs/figures/anivia-sheet-1.jpeg>]
-<docs/figures/anivia-sheet-2.jpeg, id=32, 584.1825pt x 674.52pt>
+ [6 <./docs/figures/anivia-sheet-1.jpeg>]
+<docs/figures/anivia-sheet-2.jpeg, id=36, 584.1825pt x 674.52pt>
 File: docs/figures/anivia-sheet-2.jpeg Graphic file (type jpg)
 <use docs/figures/anivia-sheet-2.jpeg>
-Package pdftex.def Info: docs/figures/anivia-sheet-2.jpeg  used on input line 9
-4.
+Package pdftex.def Info: docs/figures/anivia-sheet-2.jpeg  used on input line 1
+07.
 (pdftex.def)             Requested size: 416.74243pt x 481.18716pt.
- [6 <./docs/figures/anivia-sheet-2.jpeg>]
-<docs/figures/anivia-sheet-3.jpeg, id=37, 615.0478pt x 632.3625pt>
+ [7 <./docs/figures/anivia-sheet-2.jpeg>]
+<docs/figures/anivia-sheet-3.jpeg, id=42, 615.0478pt x 632.3625pt>
 File: docs/figures/anivia-sheet-3.jpeg Graphic file (type jpg)
 <use docs/figures/anivia-sheet-3.jpeg>
-Package pdftex.def Info: docs/figures/anivia-sheet-3.jpeg  used on input line 9
-9.
+Package pdftex.def Info: docs/figures/anivia-sheet-3.jpeg  used on input line 1
+12.
 (pdftex.def)             Requested size: 416.73479pt x 428.46661pt.
- [7 <./docs/figures/anivia-sheet-3.jpeg>]
-<docs/figures/anivia-sheet-4.jpeg, id=43, 619.56468pt x 675.27281pt>
+
+[8 <./docs/figures/anivia-sheet-3.jpeg>]
+<docs/figures/anivia-sheet-4.jpeg, id=47, 619.56468pt x 675.27281pt>
 File: docs/figures/anivia-sheet-4.jpeg Graphic file (type jpg)
 <use docs/figures/anivia-sheet-4.jpeg>
 Package pdftex.def Info: docs/figures/anivia-sheet-4.jpeg  used on input line 1
-04.
+17.
 (pdftex.def)             Requested size: 416.72276pt x 454.19238pt.
- [8 <./docs/figures/anivia-sheet-4.jpeg>]
-[9
+ [9 <./docs/figures/anivia-sheet-4.jpeg>] [10
 
 
 
 
 
-] (latex_build/01_patent_specification_corrected.aux)
+] [11] (latex_build/01_patent_specification_corrected.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -450,20 +451,20 @@ ot changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 11468 strings out of 476182
- 181398 string characters out of 5795595
+ 11488 strings out of 476182
+ 181568 string characters out of 5795595
  1935975 words of memory out of 5000000
  33230 multiletter control sequences out of 15000+600000
- 569513 words of font info for 117 fonts, out of 8000000 for 9000
+ 570138 words of font info for 127 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 75i,6n,79p,1030b,573s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,6n,79p,1030b,575s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on latex_build/01_patent_specification_corrected.pdf (9 pages, 2
-44335 bytes).
+Output written on latex_build/01_patent_specification_corrected.pdf (11 pages, 
+249434 bytes).
 PDF statistics:
- 76 PDF objects out of 1000 (max. 8388607)
- 56 compressed objects within 1 object stream
- 20 named destinations out of 1000 (max. 500000)
+ 88 PDF objects out of 1000 (max. 8388607)
+ 66 compressed objects within 1 object stream
+ 25 named destinations out of 1000 (max. 500000)
  10261 words of extra memory for PDF output out of 12000 (max. 10000000)
 

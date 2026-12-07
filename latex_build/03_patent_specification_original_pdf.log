@@ -1,9 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  7 DEC 2026 22:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  7 DEC 2026 23:43
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**/data/Documents/anivia/03_patent_specification_original_pdf.tex
-(/data/Documents/anivia/03_patent_specification_original_pdf.tex
+**03_patent_specification_original_pdf.tex
+(./03_patent_specification_original_pdf.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
@@ -279,7 +279,7 @@ File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count283
 \l__pdf_internal_box=\box59
 )
-(/data/Documents/anivia/latex_build/03_patent_specification_original_pdf.aux)
+(latex_build/03_patent_specification_original_pdf.aux)
 \openout1 = `03_patent_specification_original_pdf.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 15.
@@ -356,17 +356,18 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 Package hyperref Info: Link coloring OFF on input line 15.
-(/data/Documents/anivia/latex_build/03_patent_specification_original_pdf.out)
-(/data/Documents/anivia/latex_build/03_patent_specification_original_pdf.out)
+(latex_build/03_patent_specification_original_pdf.out)
+(latex_build/03_patent_specification_original_pdf.out)
 \@outlinefile=\write3
 \openout3 = `03_patent_specification_original_pdf.out'.
 
-
-[1
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 49.
+ [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-di
-st/fonts/enc/dvips/base/8r.enc}] [2]
-(/data/Documents/anivia/latex_build/03_patent_specification_original_pdf.aux)
+st/fonts/enc/dvips/base/8r.enc}] [2] [3] (latex_build/03_patent_specification_o
+riginal_pdf.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -376,20 +377,21 @@ s not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 10348 strings out of 476182
- 164285 string characters out of 5795595
- 1959975 words of memory out of 5000000
- 32175 multiletter control sequences out of 15000+600000
- 573578 words of font info for 104 fonts, out of 8000000 for 9000
+ 10381 strings out of 476182
+ 164292 string characters out of 5795595
+ 1971975 words of memory out of 5000000
+ 32179 multiletter control sequences out of 15000+600000
+ 577888 words of font info for 123 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 75i,5n,79p,1056b,576s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,5n,79p,1033b,577s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on /data/Documents/anivia/latex_build/03_patent_specification_or
-iginal_pdf.pdf (2 pages, 31562 bytes).
+e/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/te
+xmf-dist/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on latex_build/03_patent_specification_original_pdf.pdf (3 pages
+, 43144 bytes).
 PDF statistics:
- 36 PDF objects out of 1000 (max. 8388607)
- 27 compressed objects within 1 object stream
- 4 named destinations out of 1000 (max. 500000)
- 16385 words of extra memory for PDF output out of 17280 (max. 10000000)
+ 51 PDF objects out of 1000 (max. 8388607)
+ 39 compressed objects within 1 object stream
+ 5 named destinations out of 1000 (max. 500000)
+ 20481 words of extra memory for PDF output out of 20736 (max. 10000000)
 
