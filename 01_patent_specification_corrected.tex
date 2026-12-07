@@ -88,7 +88,7 @@ The following patent-style figures illustrate the technical relationships that s
 \draw[arrow] (wearable) -- (firmware);
 \draw[arrow] (firmware) -- (backend);
 \draw[arrow] (backend) -- (passport);
-\draw[arrow] (backend.south) to[bend right=28] (firmware.south);
+\draw[arrow] (backend.south) to[out=-90,in=-90,looseness=1.45] (firmware.south);
 \end{tikzpicture}
 \caption{FIG 6: ANIVIA architecture and event flow.}
 \end{figure}
