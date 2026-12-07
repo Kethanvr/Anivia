@@ -1,0 +1,11 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating-system/editor files
+.DS_Store
+Thumbs.db
+*~
