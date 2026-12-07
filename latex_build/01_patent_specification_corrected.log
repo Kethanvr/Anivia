@@ -1,9 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  7 DEC 2026 22:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  7 DEC 2026 23:04
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**/data/Documents/anivia/01_patent_specification_corrected.tex
-(/data/Documents/anivia/01_patent_specification_corrected.tex
+**01_patent_specification_corrected.tex
+(./01_patent_specification_corrected.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
@@ -120,6 +120,26 @@ Package: tabularx 2023/07/08 v2.11c `tabularx' package (DPC)
 \TX@cols=\count269
 \TX@ftn=\toks25
 )
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen158
+\Gin@req@width=\dimen159
+)
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
 Package: hyperref 2024-01-20 v7.01h Hypertext links for LaTeX
 
@@ -166,7 +186,7 @@ Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
 \c@section@level=\count270
 )
-\@linkdim=\dimen158
+\@linkdim=\dimen160
 \Hy@linkcounter=\count271
 \Hy@pagecounter=\count272
 
@@ -199,7 +219,7 @@ Package hyperref Info: Bookmarks ON on input line 4446.
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4784.
-\XeTeXLinkMargin=\dimen159
+\XeTeXLinkMargin=\dimen161
 
 (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
@@ -209,8 +229,8 @@ Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
 \Fld@menulength=\count275
-\Field@Width=\dimen160
-\Fld@charsize=\dimen161
+\Field@Width=\dimen162
+\Fld@charsize=\dimen163
 Package hyperref Info: Hyper figures OFF on input line 6063.
 Package hyperref Info: Link nesting OFF on input line 6068.
 Package hyperref Info: Hyper index ON on input line 6071.
@@ -251,7 +271,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip54
 )
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 17
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 18
 .
 
 (/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1phv.fd
@@ -262,27 +282,27 @@ File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count281
 \l__pdf_internal_box=\box55
 )
-(/data/Documents/anivia/latex_build/01_patent_specification_corrected.aux)
+(latex_build/01_patent_specification_corrected.aux)
 \openout1 = `01_patent_specification_corrected.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -318,19 +338,19 @@ LaTeX Font Info:    ... okay on input line 17.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 17.
-Package microtype Info: Applying patch `item' on input line 17.
-Package microtype Info: Applying patch `toc' on input line 17.
-Package microtype Info: Applying patch `eqnum' on input line 17.
-Package microtype Info: Applying patch `footnote' on input line 17.
-Package microtype Info: Applying patch `verbatim' on input line 17.
+LaTeX Info: Redefining \microtypecontext on input line 18.
+Package microtype Info: Applying patch `item' on input line 18.
+Package microtype Info: Applying patch `toc' on input line 18.
+Package microtype Info: Applying patch `eqnum' on input line 18.
+Package microtype Info: Applying patch `footnote' on input line 18.
+Package microtype Info: Applying patch `verbatim' on input line 18.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: Automatic font expansion enabled (level 2),
 (microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
 Package microtype Info: Using default expansion set `alltext-nott'.
-LaTeX Info: Redefining \showhyphens on input line 17.
+LaTeX Info: Redefining \showhyphens on input line 18.
 Package microtype Info: No adjustment of tracking.
 Package microtype Info: No adjustment of interword spacing.
 Package microtype Info: No adjustment of character kerning.
@@ -338,24 +358,46 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `phv' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-Package hyperref Info: Link coloring OFF on input line 17.
-(/data/Documents/anivia/latex_build/01_patent_specification_corrected.out)
-(/data/Documents/anivia/latex_build/01_patent_specification_corrected.out)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count282
+\scratchdimen=\dimen164
+\scratchbox=\box56
+\nofMPsegments=\count283
+\nofMParguments=\count284
+\everyMPshowfont=\toks26
+\MPscratchCnt=\count285
+\MPscratchDim=\dimen165
+\MPnumerator=\count286
+\makeMPintoPDFobject=\count287
+\everyMPtoPDFconversion=\toks27
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+Package hyperref Info: Link coloring OFF on input line 18.
+
+(latex_build/01_patent_specification_corrected.out)
+(latex_build/01_patent_specification_corrected.out)
 \@outlinefile=\write3
 \openout3 = `01_patent_specification_corrected.out'.
 
-
-[1
+ [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-di
 st/fonts/enc/dvips/base/8r.enc}] [2]
-Underfull \hbox (badness 1082) in paragraph at lines 70--71
+Underfull \hbox (badness 1082) in paragraph at lines 71--72
 []\T1/phv/m/n/10.95 (+20) Visual di-ag-nos-tics and lo-cal-ized own-er-ship pa-
 ram-e-ters are de-ployed via a 0.96-inch
  []
 
-LaTeX Font Info:    Trying to load font information for TS1+phv on input line 7
-9.
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 8
+0.
 (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1phv.fd
 File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
 )
@@ -363,8 +405,42 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `phv' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [3] [4] [5]
-(/data/Documents/anivia/latex_build/01_patent_specification_corrected.aux)
+ [3] [4]
+<docs/figures/anivia-sheet-1.jpeg, id=27, 617.30624pt x 679.03688pt>
+File: docs/figures/anivia-sheet-1.jpeg Graphic file (type jpg)
+<use docs/figures/anivia-sheet-1.jpeg>
+Package pdftex.def Info: docs/figures/anivia-sheet-1.jpeg  used on input line 8
+9.
+(pdftex.def)             Requested size: 416.73909pt x 458.41301pt.
+ [5 <./docs/figures/anivia-sheet-1.jpeg>]
+<docs/figures/anivia-sheet-2.jpeg, id=32, 584.1825pt x 674.52pt>
+File: docs/figures/anivia-sheet-2.jpeg Graphic file (type jpg)
+<use docs/figures/anivia-sheet-2.jpeg>
+Package pdftex.def Info: docs/figures/anivia-sheet-2.jpeg  used on input line 9
+4.
+(pdftex.def)             Requested size: 416.74243pt x 481.18716pt.
+ [6 <./docs/figures/anivia-sheet-2.jpeg>]
+<docs/figures/anivia-sheet-3.jpeg, id=37, 615.0478pt x 632.3625pt>
+File: docs/figures/anivia-sheet-3.jpeg Graphic file (type jpg)
+<use docs/figures/anivia-sheet-3.jpeg>
+Package pdftex.def Info: docs/figures/anivia-sheet-3.jpeg  used on input line 9
+9.
+(pdftex.def)             Requested size: 416.73479pt x 428.46661pt.
+ [7 <./docs/figures/anivia-sheet-3.jpeg>]
+<docs/figures/anivia-sheet-4.jpeg, id=43, 619.56468pt x 675.27281pt>
+File: docs/figures/anivia-sheet-4.jpeg Graphic file (type jpg)
+<use docs/figures/anivia-sheet-4.jpeg>
+Package pdftex.def Info: docs/figures/anivia-sheet-4.jpeg  used on input line 1
+04.
+(pdftex.def)             Requested size: 416.72276pt x 454.19238pt.
+ [8 <./docs/figures/anivia-sheet-4.jpeg>]
+[9
+
+
+
+
+
+] (latex_build/01_patent_specification_corrected.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -374,20 +450,20 @@ ot changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 10620 strings out of 476182
- 168417 string characters out of 5795595
+ 11468 strings out of 476182
+ 181398 string characters out of 5795595
  1935975 words of memory out of 5000000
- 32414 multiletter control sequences out of 15000+600000
+ 33230 multiletter control sequences out of 15000+600000
  569513 words of font info for 117 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 75i,5n,79p,1053b,598s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,6n,79p,1030b,573s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on /data/Documents/anivia/latex_build/01_patent_specification_co
-rrected.pdf (5 pages, 39965 bytes).
+Output written on latex_build/01_patent_specification_corrected.pdf (9 pages, 2
+44335 bytes).
 PDF statistics:
- 53 PDF objects out of 1000 (max. 8388607)
- 41 compressed objects within 1 object stream
- 16 named destinations out of 1000 (max. 500000)
- 10241 words of extra memory for PDF output out of 12000 (max. 10000000)
+ 76 PDF objects out of 1000 (max. 8388607)
+ 56 compressed objects within 1 object stream
+ 20 named destinations out of 1000 (max. 500000)
+ 10261 words of extra memory for PDF output out of 12000 (max. 10000000)
 
