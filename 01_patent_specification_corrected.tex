@@ -8,6 +8,8 @@
 \usepackage{enumitem}
 \usepackage{array,tabularx}
 \usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
 \usepackage[hidelinks]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.65em}
@@ -66,6 +68,67 @@ A QR code on the wearable or an associated identity tag provides an entry point 
 \specheading{AI-ASSISTED HEALTH RECOMMENDATIONS}
 The application and backend may analyze a pet's sensor history against an individualized baseline constructed from the pet's own activity and health trends. The system may identify changes such as reduced activity, unusual rest duration, or a sustained temperature trend and generate an explanatory recommendation for review by the owner or a veterinarian. The recommendation system is intended to support early review and is not a substitute for veterinary diagnosis.
 
+\specheading{TECHNICAL OPERATION AND EVENT RECORDING}
+For each operating cycle, the controller receives a location result, battery state, communication state, alert state, and timestamp. A state-selection routine evaluates these inputs in a defined order: an emergency alert has priority, a validated boundary breach has the next priority, loss of communication selects offline synchronization, low battery inside a safe zone selects reduced tracking, and all other conditions select normal tracking. The selected state controls at least one of GPS sampling interval, wireless transmission interval, sensor sampling interval, display status, or buzzer status.
+
+Each event record contains the Pet ID, Device ID, event type, timestamp, selected operating state, relevant sensor values, and synchronization status. When communication is unavailable, the event is stored in local non-volatile memory with a sequence number. When communication returns, the backend accepts records in sequence order, rejects duplicate sequence numbers, and associates accepted records with the Pet Passport. This event structure links the physical state transition to the digital record without treating a generic GPS location or generic health value as the inventive feature.
+
+The recommendation routine first filters and timestamps sensor observations, derives activity and rest features over a selected time window, compares those features with a pet-specific baseline, and applies configurable deviation thresholds. It then creates a wellness prompt containing the observed trend, comparison period, confidence or data-quality indicator, and suggested owner or veterinary review. The routine does not issue a veterinary diagnosis or replace clinical examination.
+
+\specheading{TECHNICAL FIGURES}
+The following patent-style figures illustrate the technical relationships that support the claimed combination.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.78, transform shape, node distance=7mm and 8mm, >=Latex, every node/.style={font=\small}, block/.style={draw, rounded corners, align=center, minimum width=29mm, minimum height=13mm}, arrow/.style={->, thick}]
+\node[block] (wearable) {Wearable hardware\\GPS, inertial,\\temperature sensors};
+\node[block, right=of wearable] (firmware) {Embedded controller\\state selection\\local event storage};
+\node[block, right=of firmware] (backend) {Application/backend\\alerts, trends,\\recommendations};
+\node[block, right=of backend] (passport) {ANIVIA Pet Passport\\Pet ID + Device ID\\role-controlled records};
+\draw[arrow] (wearable) -- (firmware);
+\draw[arrow] (firmware) -- (backend);
+\draw[arrow] (backend) -- (passport);
+\draw[arrow] (backend.south) to[bend right=28] (firmware.south);
+\end{tikzpicture}
+\caption{FIG 6: ANIVIA architecture and event flow.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[node distance=9mm and 11mm, >=Latex, every node/.style={font=\small}, state/.style={draw, rounded corners, align=center, minimum width=31mm, minimum height=11mm}, arrow/.style={->, thick}]
+\node[state] (safe) {Safe-zone\\reduced tracking};
+\node[state, right=of safe] (normal) {Normal tracking\\scheduled updates};
+\node[state, right=of normal] (warning) {Boundary warning\\higher sampling};
+\node[state, below=of warning] (emergency) {Emergency tracking\\priority alerts};
+\node[state, below=of safe] (offline) {Offline sync\\local sequence records};
+\draw[arrow] (safe) -- (normal);
+\draw[arrow] (normal) -- (warning);
+\draw[arrow] (warning) -- (emergency);
+\draw[arrow] (emergency) -- (normal);
+\draw[arrow] (normal) -- (offline);
+\draw[arrow] (offline) -- (safe);
+\draw[arrow] (warning) to[bend left=20] (safe);
+\end{tikzpicture}
+\caption{FIG 7: Operating-state transition logic controlled by geofence, battery, connectivity, and alert inputs.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[node distance=8mm and 13mm, >=Latex, every node/.style={font=\small}, block/.style={draw, rounded corners, align=center, minimum width=34mm, minimum height=12mm}, decision/.style={draw, diamond, aspect=2, align=center, inner sep=1pt}, arrow/.style={->, thick}]
+\node[block] (scan) {QR scan or\\authenticated login};
+\node[decision, right=of scan] (auth) {Access\\authorized?};
+\node[block, right=of auth] (limited) {Limited recovery\\profile};
+\node[block, below=of limited] (records) {Permitted health,\\travel, or vet records};
+\node[block, below=of scan] (log) {Access event\\and permission log};
+\draw[arrow] (scan) -- (auth);
+\draw[arrow] (auth) -- node[above]{no} (limited);
+\draw[arrow] (auth) -- node[right]{yes} (records);
+\draw[arrow] (limited) -- (log);
+\draw[arrow] (records) -- (log);
+\end{tikzpicture}
+\caption{FIG 8: Controlled Pet Passport access flow.}
+\end{figure}
+
 \specheading{OBJECTS OF THE INVENTION}
 \begin{enumerate}
 \item To establish a battery-aware pet wearable that changes location and communication activity in response to geofence state, battery condition, connectivity, and alert state.
@@ -81,7 +144,7 @@ The Central Sensor and Processing Deck (101) incorporates an ESP32 NodeMCU Micro
 
 Geospatial coordination tracking is executed via a NEO-6M High-Precision Global Positioning System (GPS) Transceiver Module (3) linked to the primary microcontroller via a hardware UART interface. The GPS module processes real-time location vectors, physical velocity vectors, and timestamp configurations. To maintain maximum power efficiency, the microcontroller core executes a boundary validation loop comparing live coordinates against an encrypted safe-zone matrix stored in solid-state memory. Upon confirming that the device resides within a safe zone, the primary controller shifts the GPS module into an ultra-low-power standby mode, managing localized proximity tracking via low-energy beacon signals. When a boundary breach is validated, the system instantly restores full power to the GPS module and initiates automated cellular emergency broadcast protocols via an integrated modem link.
 
-Visual diagnostics and localized ownership parameters are deployed via a 0.96-inch Monochrome OLED Display Module (4) and an Active Telemetry Buzzer System (5) connected to dedicated digital GPIO pins on the processing core. The display frame renders live power telemetry, connection metrics, and an unalterable ownership QR tag. The audio buzzer operates under automated firmware triggers, executing structured audio profiles to signal geofence boundary adjustments, system exceptions, or localized tracking responses initiated by an authenticated external master application.
+Visual diagnostics and localized ownership parameters are deployed via an OLED display (4) and buzzer (5) connected to dedicated digital GPIO pins on the processing core. The display frame renders power telemetry, connection metrics, and a device-linked ownership QR tag. The buzzer operates under firmware triggers and executes structured audio profiles for boundary adjustments, system exceptions, or authenticated recovery commands.
 
 The Autonomous Power Logistics Matrix (102) guarantees independent, line-free hardware operation. It utilizes a high-capacity 3.7V 1000mAh Lithium-Ion Rechargeable Battery Cell (6) serving as the primary electrical reservoir. Power management is governed by an inline TP4056 Linear Charge Controller Assembly (7) configured with thermal monitoring, over-current isolation circuits, and explicit low-voltage cutoff boundaries. The raw battery cell output is routed through an MT3608 High-Efficiency Step-Up DC-DC Converter (8) that converts fluctuating cell potentials into a stable 5V VCC distribution rail, driving the processing core, GPS engines, and diagnostic displays without electrical ripple degradation.
 
@@ -129,6 +192,9 @@ The mechanical configuration and physical dimensions of the integrated physical-
 \item The tracking platform (100) of Claim 1, wherein the edge microcontroller selects between safe-zone, normal tracking, boundary-warning, emergency tracking, and offline synchronization states based on a geofence result, battery condition, communication availability, and an alert condition, and changes at least one location-sampling or communication parameter according to the selected state.
 \item The tracking platform (100) of Claim 1, wherein a unique Pet ID is associated with a linked Device ID and the Pet Passport provides role-based access to at least one of health records, vaccination records, veterinary documents, travel documents, and lost-pet contact information through an authenticated scan or login flow.
 \item The tracking platform (100) of Claim 1, wherein the software system compares timestamped sensor data with an individualized activity or health baseline and generates an explanatory recommendation when a measured trend deviates from the baseline, the recommendation being provided as a wellness prompt for owner or veterinary review.
+\item The tracking platform (100) of Claim 7, wherein an event record includes the Pet ID, Device ID, event type, timestamp, selected operating state, sensor data, sequence number, and synchronization status, and wherein locally stored records are synchronized in sequence order after communication is restored.
+\item The tracking platform (100) of Claim 8, wherein the authenticated scan or login flow exposes a limited recovery profile to an unauthenticated finder and exposes health, veterinary, or travel records only according to a role permission associated with the Pet Passport.
+\item The tracking platform (100) of Claim 9, wherein the explanatory recommendation includes an observed trend, comparison period, data-quality indicator, and suggested owner or veterinary review without issuing a veterinary diagnosis.
 \end{enumerate}
 
 \specheading{ABSTRACT}

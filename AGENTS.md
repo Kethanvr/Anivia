@@ -14,7 +14,7 @@ This repository stores the ANIVIA patent and inventor-privilege documents, their
 ## Patent and prior-art reference
 
 - Always consult `03_patent_specification_original_pdf.tex` when discussing ANIVIA novelty, prior art, or patent differences.
-- Its comparative novelty table lists the researched patent IDs, Indian sources, commercial references, and links, including CA3121938C, CA2916355A1, US11564572B2, WO2019132803A2, US10045511B1, US8816864B2, US20200359605A1, JP7578805B2, US7411492B2, US9615547B2, US20210125152A1, PetHub, IN202411070545A, and KSCST 49S BE 0391.
+- Its comparative novelty table lists the researched patent IDs, Indian sources, commercial references, and links, including CA3121938C, CA2916355A1, US11564572B2, WO2019132803A2, US10045511B1, US8816864B2, US20200359605A1, JP7578805B2, US7411492B2, US9615547B2, US20210125152A1, PetHub, IN202411070545A, KSCST 49S BE 0391, and IN202411000987A.
 - Do not describe a feature as novel without checking that comparison and distinguishing the exact technical mechanism.
 - Treat patentability and infringement conclusions as requiring qualified patent counsel; document-based analysis is not legal advice.
 

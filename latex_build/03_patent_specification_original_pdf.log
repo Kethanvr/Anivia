@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  7 DEC 2026 23:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  7 DEC 2026 23:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -377,21 +377,21 @@ s not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 10381 strings out of 476182
- 164292 string characters out of 5795595
- 1971975 words of memory out of 5000000
+ 10384 strings out of 476182
+ 164319 string characters out of 5795595
+ 1974975 words of memory out of 5000000
  32179 multiletter control sequences out of 15000+600000
- 577888 words of font info for 123 fonts, out of 8000000 for 9000
+ 578013 words of font info for 125 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  75i,5n,79p,1033b,577s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/te
 xmf-dist/fonts/type1/urw/helvetic/uhvro8a.pfb>
 Output written on latex_build/03_patent_specification_original_pdf.pdf (3 pages
-, 43144 bytes).
+, 44120 bytes).
 PDF statistics:
- 51 PDF objects out of 1000 (max. 8388607)
- 39 compressed objects within 1 object stream
+ 53 PDF objects out of 1000 (max. 8388607)
+ 41 compressed objects within 1 object stream
  5 named destinations out of 1000 (max. 500000)
  20481 words of extra memory for PDF output out of 20736 (max. 10000000)
 
