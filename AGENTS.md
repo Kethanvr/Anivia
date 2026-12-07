@@ -38,6 +38,8 @@ This repository stores the ANIVIA patent and inventor-privilege documents, their
 
 - After every repository change, inspect the diff and run the relevant verification.
 - Commit every completed change with a focused commit message.
-- Push every completed commit to `origin/main` immediately.
+- This repository does not use pull requests. Do not open or request a pull request for repository changes.
+- Make changes on a feature branch/worktree, commit and push the feature branch when useful, then merge the completed branch locally into `main` after verification.
+- Push the locally merged `main` branch to `origin/main` after verification.
 - Do not leave completed repository changes uncommitted or unpushed.
 - Preserve unrelated user changes and never expose secrets or credentials.

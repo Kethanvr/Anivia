@@ -23,7 +23,7 @@
 FORM 2\\
 THE PATENT ACT 1970 (39 of 1970)\\
 \&\\
-The Patents Rules, 2003 COMPLETE SPECIFICATION\\
+The Patents Rules, 2003 PROVISIONAL SPECIFICATION\\
 (See section 10 and M.13)
 \end{center}
 
@@ -36,7 +36,7 @@ Nationality: Indian\\
 Address: Department of Information Science and Engineering, CMR Institute of Technology, \#132, ITPL Road, AECS Layout, Kundalahalli, Bengaluru, Karnataka -- 560037, India.
 
 \specheading{3. PREAMBLE TO THE DESCRIPTION}
-The following specification particularly describes the invention and the manner in which it is to be performed.
+The following specification describes the invention.
 
 \specheading{FIELD OF INVENTION}
 This invention relates to the structural design of an integrated physical-to-digital hardware enclosure and electronic routing subsystem optimized for non-human domestic animals (pets). More particularly, the present invention relates to an interconnected multi-sensor tracking wearable device equipped with hardwired edge state-machines, hardware-level frequency switches, and a solid-state data allocation framework that unifies physical movement logs, structural health telemetry, and verifiable mechanical memory passport modules into distinct diagnostic data streams and physical security parameters.
@@ -181,20 +181,21 @@ The mechanical configuration and physical dimensions of the integrated physical-
 \end{figure}
 \clearpage
 
-\specheading{I/WE CLAIM}
+\specheading{DRAFT PROTECTION THEMES FOR THE COMPLETE SPECIFICATION}
+The following numbered items record the technical protection themes intended for development into formal claims in the complete specification. They are included as drafting material and are not presented as a granted patent or as a final claim set for filing in this provisional draft.
 \begin{enumerate}
 \item An intelligent pet wellness wearable system (100) comprising: a wearable node having a controller (1), a location sensor (3), an inertial sensor (2), a rechargeable power source (6), a communication interface, and local non-volatile storage; a backend system coupled to the wearable node; and a digital Pet Passport associated with a Pet ID and a Device ID; wherein the controller selects an operating state from a safe-zone state, a normal tracking state, a boundary-warning state, an emergency tracking state, and an offline synchronization state according to at least a geofence result, battery condition, communication availability, and alert condition, changes at least one sampling or communication parameter according to the selected operating state, and records wearable events for association with the digital Pet Passport.
-\item The tracking platform (100) of Claim 1, wherein said edge microcontroller core (1) consists of an ESP32 NodeMCU processing block containing integrated wireless communication transceivers running an embedded spatial coordinate comparative loop.
-\item The tracking platform (100) of Claim 1, wherein said multi-axis inertial kinetic tracker (2) consists of an MPU6050 accelerometer and gyroscope configuration configured to sample physical displacement log arrays across three orthogonal translation and rotation axes.
-\item The tracking platform (100) of Claim 2 and Claim 3, wherein the edge microcontroller execution core processes continuous datasets from the multi-axis inertial kinetic tracker (2) to isolate structural motion changes and evaluate live variance variables against a localized rolling behavioral baseline model.
-\item The tracking platform (100) of Claim 1, wherein the central processing deck includes a 0.96-inch monochrome OLED visual display module (4) and an active telemetry audio buzzer system (5) wired to dedicated digital controller pins to project operational states and emit audible alarm signatures during verified boundary transitions.
-\item The tracking platform (100) of Claim 1 and Claim 5, wherein the complete hardware assembly interfaces with a secure software data ledger tier that links live location matrices and biometric logging timelines with a controlled digital pet passport containing authorized travel credentials and clinical record logs.
-\item The tracking platform (100) of Claim 1, wherein the edge microcontroller selects between safe-zone, normal tracking, boundary-warning, emergency tracking, and offline synchronization states based on a geofence result, battery condition, communication availability, and an alert condition, and changes at least one location-sampling or communication parameter according to the selected state.
-\item The tracking platform (100) of Claim 1, wherein a unique Pet ID is associated with a linked Device ID and the Pet Passport provides role-based access to at least one of health records, vaccination records, veterinary documents, travel documents, and lost-pet contact information through an authenticated scan or login flow.
-\item The tracking platform (100) of Claim 1, wherein the software system compares timestamped sensor data with an individualized activity or health baseline and generates an explanatory recommendation when a measured trend deviates from the baseline, the recommendation being provided as a wellness prompt for owner or veterinary review.
-\item The tracking platform (100) of Claim 7, wherein an event record includes the Pet ID, Device ID, event type, timestamp, selected operating state, sensor data, sequence number, and synchronization status, and wherein locally stored records are synchronized in sequence order after communication is restored.
-\item The tracking platform (100) of Claim 8, wherein the authenticated scan or login flow exposes a limited recovery profile to an unauthenticated finder and exposes health, veterinary, or travel records only according to a role permission associated with the Pet Passport.
-\item The tracking platform (100) of Claim 9, wherein the explanatory recommendation includes an observed trend, comparison period, data-quality indicator, and suggested owner or veterinary review without issuing a veterinary diagnosis.
+\item The tracking platform (100) of Item 1, wherein said edge microcontroller core (1) consists of an ESP32 NodeMCU processing block containing integrated wireless communication transceivers running an embedded spatial coordinate comparative loop.
+\item The tracking platform (100) of Item 1, wherein said multi-axis inertial kinetic tracker (2) consists of an MPU6050 accelerometer and gyroscope configuration configured to sample physical displacement log arrays across three orthogonal translation and rotation axes.
+\item The tracking platform (100) of Items 2 and 3, wherein the edge microcontroller execution core processes continuous datasets from the multi-axis inertial kinetic tracker (2) to isolate structural motion changes and evaluate live variance variables against a localized rolling behavioral baseline model.
+\item The tracking platform (100) of Item 1, wherein the central processing deck includes a 0.96-inch monochrome OLED visual display module (4) and an active telemetry audio buzzer system (5) wired to dedicated digital controller pins to project operational states and emit audible alarm signatures during verified boundary transitions.
+\item The tracking platform (100) of Items 1 and 5, wherein the complete hardware assembly interfaces with a secure software data ledger tier that links live location matrices and biometric logging timelines with a controlled digital pet passport containing authorized travel credentials and clinical record logs.
+\item The tracking platform (100) of Item 1, wherein the edge microcontroller selects between safe-zone, normal tracking, boundary-warning, emergency tracking, and offline synchronization states based on a geofence result, battery condition, communication availability, and an alert condition, and changes at least one location-sampling or communication parameter according to the selected state.
+\item The tracking platform (100) of Item 1, wherein a unique Pet ID is associated with a linked Device ID and the Pet Passport provides role-based access to at least one of health records, vaccination records, veterinary documents, travel documents, and lost-pet contact information through an authenticated scan or login flow.
+\item The tracking platform (100) of Item 1, wherein the software system compares timestamped sensor data with an individualized activity or health baseline and generates an explanatory recommendation when a measured trend deviates from the baseline, the recommendation being provided as a wellness prompt for owner or veterinary review.
+\item The tracking platform (100) of Item 7, wherein an event record includes the Pet ID, Device ID, event type, timestamp, selected operating state, sensor data, sequence number, and synchronization status, and wherein locally stored records are synchronized in sequence order after communication is restored.
+\item The tracking platform (100) of Item 8, wherein the authenticated scan or login flow exposes a limited recovery profile to an unauthenticated finder and exposes health, veterinary, or travel records only according to a role permission associated with the Pet Passport.
+\item The tracking platform (100) of Item 9, wherein the explanatory recommendation includes an observed trend, comparison period, data-quality indicator, and suggested owner or veterinary review without issuing a veterinary diagnosis.
 \end{enumerate}
 
 \specheading{ABSTRACT}
