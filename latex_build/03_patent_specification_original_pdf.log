@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  8 DEC 2026 18:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  8 DEC 2026 18:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -379,7 +379,7 @@ s not changed.
 Here is how much of TeX's memory you used:
  10373 strings out of 476182
  164226 string characters out of 5795595
- 1974975 words of memory out of 5000000
+ 1973975 words of memory out of 5000000
  32179 multiletter control sequences out of 15000+600000
  577576 words of font info for 118 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
@@ -388,7 +388,7 @@ Here is how much of TeX's memory you used:
 e/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/te
 xmf-dist/fonts/type1/urw/helvetic/uhvro8a.pfb>
 Output written on latex_build/03_patent_specification_original_pdf.pdf (3 pages
-, 43463 bytes).
+, 43508 bytes).
 PDF statistics:
  53 PDF objects out of 1000 (max. 8388607)
  41 compressed objects within 1 object stream
