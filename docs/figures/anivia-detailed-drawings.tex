@@ -24,7 +24,7 @@
 \node[view,right=22mm of front] (side) {Side view\\strap or collar\\interface};
 \node[view,below=24mm of front] (rear) {Rear view\\sensor contact\\and charging access};
 \node[view,below=24mm of side] (mount) {Mounting region\\device retention\\and service access};
-\draw[arrow] (front) -- node[above=2mm,font=\small]{housing relation} (side);
+\draw[arrow] (front) -- node[pos=.5,above=5mm,fill=white,inner sep=1pt,font=\small]{housing relation} (side);
 \draw[arrow] (front) -- node[left=2mm,font=\small]{sensor-facing side} (rear);
 \draw[arrow] (side) -- node[right=2mm,font=\small]{attachment relation} (mount);
 \end{tikzpicture}
