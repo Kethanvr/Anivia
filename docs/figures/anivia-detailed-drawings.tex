@@ -1,0 +1,138 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[a4paper,top=42mm,left=42mm,bottom=32mm,right=32mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\sheetheader}[1]{%
+  \begin{center}\textbf{ANIVIA -- Battery-Aware Pet Wellness Wearable with Digital Pet Passport}\end{center}
+  \noindent\makebox[\textwidth][l]{Applicant(s): Kethan VR, Jyotsna G, Keerthi S, Dr Jagadishwari\hfill Sheet No.: #1}\\[-1mm]
+  \hrulefill\\[10mm]}
+\newcommand{\signatureline}{\vfill\hfill Signature: \rule{35mm}{0.4pt}}
+\newcommand{\figcaption}[1]{\vspace{10mm}\begin{center}\textbf{#1}\end{center}}
+
+\begin{document}
+
+\sheetheader{1}
+\begin{center}
+\begin{tikzpicture}[scale=0.82,transform shape,>=Latex,
+  every node/.style={font=\large},
+  view/.style={draw,rounded corners,align=center,minimum width=42mm,minimum height=28mm},
+  arrow/.style={->,thick}]
+\node[view] (front) {Front view\\wearable housing\\(100)};
+\node[view,right=22mm of front] (side) {Side view\\strap or collar\\interface};
+\node[view,below=24mm of front] (rear) {Rear view\\sensor contact\\and charging access};
+\node[view,below=24mm of side] (mount) {Mounting region\\device retention\\and service access};
+\draw[arrow] (front) -- node[above]{housing relation} (side);
+\draw[arrow] (front) -- node[left]{sensor-facing side} (rear);
+\draw[arrow] (side) -- node[right]{attachment relation} (mount);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 13 -- Illustrative exterior and mounting views of the ANIVIA wearable enclosure.}
+\signatureline
+\clearpage
+
+\sheetheader{2}
+\begin{center}
+\begin{tikzpicture}[scale=0.64,transform shape,>=Latex,
+  every node/.style={font=\large},
+  part/.style={draw,align=center,minimum width=45mm,minimum height=20mm},
+  arrow/.style={->,thick}]
+\node[draw,rounded corners,minimum width=125mm,minimum height=112mm] (housing) {};
+\node[part] (battery) {Rechargeable battery\\(6)};
+\node[part,above=12mm of battery] (power) {Power controller\\and regulator (7, 8)};
+\node[part,above=12mm of power] (controller) {Embedded controller\\and local storage (1, 13)};
+\node[part,left=24mm of controller] (gps) {GPS module (3)};
+\node[part,right=24mm of controller] (imu) {Inertial sensor (2)};
+\node[part,above=12mm of controller] (display) {OLED display (4)\\and buzzer (5)};
+\draw[arrow] (battery) -- (power);
+\draw[arrow] (power) -- (controller);
+\draw[arrow] (gps) -- (controller);
+\draw[arrow] (imu) -- (controller);
+\draw[arrow] (controller) -- (display);
+\node[below=4mm of housing.south] {Wearable enclosure (100)};
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 14 -- Illustrative exploded functional arrangement of wearable components.}
+\signatureline
+\clearpage
+
+\sheetheader{3}
+\begin{center}
+\begin{tikzpicture}[scale=0.78,transform shape,>=Latex,
+  every node/.style={font=\large},
+  block/.style={draw,rounded corners,align=center,minimum width=48mm,minimum height=22mm},
+  decision/.style={draw,diamond,aspect=2.0,align=center,inner sep=2pt,minimum width=42mm},
+  arrow/.style={->,thick}]
+\node[block] (battery) {Battery state\\and power estimate};
+\node[decision,right=of battery] (low) {Low power\\condition?};
+\node[block,right=of low] (reduced) {Reduced sampling\\and communication};
+\node[block,below=of reduced] (normal) {Normal sensing\\and scheduled updates};
+\node[decision,below=of low] (critical) {Critical\\condition?};
+\node[block,left=of critical] (safe) {Local storage\\and safe-mode operation};
+\draw[arrow] (battery) -- (low);
+\draw[arrow] (low) -- node[above]{YES} (reduced);
+\draw[arrow] (low) -- node[right]{NO} (normal);
+\draw[arrow] (reduced) -- (critical);
+\draw[arrow] (critical) -- node[above]{YES} (safe);
+\draw[arrow] (critical) -- node[below]{NO} (normal);
+\draw[arrow] (safe) to[bend left=22] (battery);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 15 -- Battery-aware sensing, communication, and local-storage control flow.}
+\signatureline
+\clearpage
+
+\sheetheader{4}
+\begin{center}
+\begin{tikzpicture}[scale=0.70,transform shape,>=Latex,
+  every node/.style={font=\large},
+  block/.style={draw,rounded corners,align=center,minimum width=43mm,minimum height=21mm},
+  arrow/.style={->,thick}]
+\node[block] (sensors) {Sensor observations\\location, motion, temperature};
+\node[block,right=of sensors] (features) {Embedded processing\\features and event selection};
+\node[block,right=of features] (records) {Local event records\\sequence and timestamp};
+\node[block,below=22mm of records] (sync) {Connectivity-aware\\synchronization service};
+\node[block,left=of sync] (backend) {Backend processing\\alerts, trends, recommendations};
+\node[block,left=of backend] (passport) {Pet Passport\\controlled records};
+\draw[arrow] (sensors) -- (features);
+\draw[arrow] (features) -- (records);
+\draw[arrow] (records) -- (sync);
+\draw[arrow] (sync) -- (backend);
+\draw[arrow] (backend) -- (passport);
+\draw[arrow] (backend) to[bend left=28] (features);
+\draw[arrow] (sync) to[bend right=28] (records);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 16 -- Sensor-to-controller-to-backend data flow with offline synchronization.}
+\signatureline
+\clearpage
+
+\sheetheader{5}
+\begin{center}
+\begin{tikzpicture}[scale=0.60,transform shape,>=Latex,
+  every node/.style={font=\large},
+  block/.style={draw,rounded corners,align=center,minimum width=45mm,minimum height=22mm},
+  decision/.style={draw,diamond,aspect=2.0,align=center,inner sep=2pt,minimum width=42mm},
+  arrow/.style={->,thick}]
+\node[block] (inputs) {Geofence, battery,\\connectivity, and alert inputs};
+\node[decision,below=18mm of inputs] (boundary) {Boundary or\\alert event?};
+\node[block,left=28mm of boundary] (normal) {Normal tracking\\scheduled updates};
+\node[block,right=28mm of boundary] (warning) {Warning tracking\\higher sampling and alert};
+\node[decision,below=22mm of boundary] (emergency) {Emergency or\\critical battery?};
+\node[block,left=28mm of emergency] (offline) {Offline/local\\sequence storage};
+\node[block,right=28mm of emergency] (priority) {Priority location\\and notification};
+\draw[arrow] (inputs) -- (boundary);
+\draw[arrow] (boundary) -- node[above]{NO} (normal);
+\draw[arrow] (boundary) -- node[above]{YES} (warning);
+\draw[arrow] (warning) -- (emergency);
+\draw[arrow] (normal) -- (emergency);
+\draw[arrow] (emergency) -- node[above]{NO} (offline);
+\draw[arrow] (emergency) -- node[above]{YES} (priority);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 17 -- Geofence, battery, connectivity, and emergency decision logic.}
+\signatureline
+
+\end{document}
