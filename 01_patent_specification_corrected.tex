@@ -77,7 +77,7 @@ Each event record contains the Pet ID, Device ID, event type, timestamp, selecte
 The recommendation routine first filters and timestamps sensor observations, derives activity and rest features over a selected time window, compares those features with a pet-specific baseline, and applies configurable deviation thresholds. It then creates a wellness prompt containing the observed trend, comparison period, confidence or data-quality indicator, and suggested owner or veterinary review. The routine does not issue a veterinary diagnosis or replace clinical examination.
 
 \specheading{TECHNICAL FIGURES}
-The following explanatory diagrams illustrate the technical relationships that support the disclosed combination. Formal black-and-white drawing sheets for the planned embodiment are appended after the existing device illustrations.
+The following explanatory diagrams illustrate the technical relationships that support the disclosed combination. Formal black-and-white drawing sheets for the planned embodiment are appended below.
 
 \begin{figure}[htbp]
 \centering
@@ -139,7 +139,7 @@ The following explanatory diagrams illustrate the technical relationships that s
 \end{enumerate}
 
 \specheading{DETAIL DESCRIPTION}
-The tracking wearable assembly (100) comprises a unified mechanical and electrical architecture structured into a Central Sensor and Processing Deck (101) and an Autonomous Power Logistics Matrix (102). The entire physical configuration is enclosed within an impact-resistant structural casing shell possessing standard outer dimensions of 61mm in width, 33mm in height, and 21mm in depth, optimizing spatial density while minimizing weight overhead on the animal chassis.
+The tracking wearable assembly (100) comprises a unified mechanical and electrical architecture structured into a Central Sensor and Processing Deck (101) and an Autonomous Power Logistics Matrix (102). The physical configuration is enclosed within an impact-resistant structural casing shell. Final outer dimensions, mounting geometry, materials, and clearances are planned embodiments to be selected and validated during prototype development.
 
 The Central Sensor and Processing Deck (101) incorporates an ESP32 NodeMCU Microcontroller (1) serving as the core computational node for handling edge routing protocols. The microcontroller features integrated Wi-Fi and dual-mode Bluetooth arrays, and communicates directly with an MPU6050 Multi-Axis Accelerometer and Gyroscope Module (2) across a physical I2C system bus. The MPU6050 module captures spatial orientation variables and rotational movement arrays across three orthogonal translation and rotation axes at a dynamically regulated sampling frequency ranging from 10Hz to 100Hz. This physical data stream is fed into a hardware processing thread to calculate rolling kinetic metrics and establish a running baseline model of physical activity.
 
@@ -152,35 +152,16 @@ The Autonomous Power Logistics Matrix (102) guarantees independent, line-free ha
 An alternate configuration incorporates an Experimental Extension Layer providing advanced physiological and ambient tracking modules. This block includes a MAX30102 PPG Optical Pulse Oximeter and Heart Rate Telemetry Sensor (9) positioned on the interior wall of the casing shell to capture cardiac wave profiles through tissue interfaces. This sensor is paired with a DS18B20 High-Precision Digital Contact Thermistor Module (10) for localized core temperature logs, a BME280 Environmental Multi-Sensor Suite (11) tracking ambient temperature, barometric pressure, and relative humidity, and a VEML7700 Digital Ambient Light Sensor (12) that yields real-time lux metrics to automate display dimming configurations and track diurnal phase changes.
 
 \specheading{DETAIL DESCRIPTION ABOUT DRAWINGS}
-The mechanical configuration and physical dimensions of the integrated physical-to-digital tracking wearable platform (100) are illustrated in accompanying sheets:
+The current explanatory and formal drawings are organized as follows:
 \begin{itemize}
-\item \textbf{FIG 1} illustrates the foundational mechanical engineering profile and structural calibration boundaries of the device. The upper view maps out the ELEVATION profiles featuring a strict 1.5mm vertical thickness constraint line. The middle section charts out the unrolled longitudinal PLAN tracker profile, mapping out the left-hand (LH) and right-hand (RH) casing attachment mechanisms optimized with an engineered 6.0mm structural width aspect limit. The lower portion of FIG 1 details the internal housing geometry, illustrating a series of concentric calibration rings defining structural diameters of 3.0, 2.6, 2.2, and 1.8 respectively, positioned adjacent to a rectangular housing frame defining components 101 and 102 within an 11.0mm scaling metric line.
-\item \textbf{FIG 2} illustrates a front orthographic assembly profile of the wearable device. The upper block details the primary structural device chassis (100) defining external boundaries of 61.0mm by 33.0mm, housing the 0.96-inch monochrome OLED display breakout window (101) alongside the active telemetry audio buzzer sound port (102). The left face displays structural alignment markers indicating concentric diameters of 21.0, 16.0, and 11.0 scaled relative to a 21.0mm vertical height marker. The lower section profiles the structural slide tracks managing components 1 and 2 along a 61.0mm longitudinal frame axis.
-\item \textbf{FIG 3 \& FIG 4} provide a 3D isometric representation and a vertical exploded layer breakdown of the wearable tracker assembly enclosure casing shell (100). FIG 3 details the fully assembled compact rectangular tracking module shell charting a 61.0mm outer width boundary. FIG 4 illustrates the structural stacking and routing sequence of the internal subcomponents, delineating Label 1 (the upper protection bezel enclosure plate configured with an integrated OLED viewing frame), Label 2 (the central computing core containing the integrated ESP32 NodeMCU circuit board), Label 3 (the internal autonomous power supply cell block housing reservoir), and Label 4 (the bottom base enclosure support plate with mechanical locking frames).
-\item \textbf{FIG 5} illustrates an exploded mechanical layout mapping the relationship between the central device housing enclosure core body block and its contextual mounting interfaces. The main schematic maps out the spatial connection pathways showing how the main central processor body core block housing (2/101) links with the detachable left-hand and right-hand side sliding mounting collar sleeves (1) featuring custom internal secure-grip friction locking ridges (4). The right margin provides a 2D side cross-sectional clipping layout detailing the interlocking seating margins and notched channels of the sleeve frame against item 4.
+\item \textbf{FIG. 6} illustrates the layered ANIVIA architecture and event flow from the wearable node through the embedded controller, application/backend, and controlled Pet Passport.
+\item \textbf{FIG. 7} illustrates operating-state transitions responsive to geofence, battery, connectivity, and alert inputs.
+\item \textbf{FIG. 8} illustrates the controlled Pet Passport access flow, including authenticated access, limited recovery information, permission logging, and permitted records.
+\item \textbf{FIG. 9} illustrates the layered system architecture and event flow in a formal drawing sheet.
+\item \textbf{FIG. 10} illustrates operating-state transitions in a formal drawing sheet.
+\item \textbf{FIG. 11} illustrates controlled Pet Passport access in a formal drawing sheet.
+\item \textbf{FIG. 12} illustrates the planned wearable component arrangement. Component values and enclosure dimensions are planned embodiments, not prototype test results.
 \end{itemize}
-
-\clearpage
-\begin{figure}[p]
-\centering
-\includegraphics[width=0.92\textwidth,height=0.88\textheight,keepaspectratio]{docs/figures/anivia-sheet-1.jpeg}
-\end{figure}
-\clearpage
-\begin{figure}[p]
-\centering
-\includegraphics[width=0.92\textwidth,height=0.88\textheight,keepaspectratio]{docs/figures/anivia-sheet-2.jpeg}
-\end{figure}
-\clearpage
-\begin{figure}[p]
-\centering
-\includegraphics[width=0.92\textwidth,height=0.88\textheight,keepaspectratio]{docs/figures/anivia-sheet-3.jpeg}
-\end{figure}
-\clearpage
-\begin{figure}[p]
-\centering
-\includegraphics[width=0.92\textwidth,height=0.88\textheight,keepaspectratio]{docs/figures/anivia-sheet-4.jpeg}
-\end{figure}
-\clearpage
 
 \includepdf[pages=-]{docs/figures/anivia-formal-drawings.pdf}
 \clearpage

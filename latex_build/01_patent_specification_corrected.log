@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  8 DEC 2026 16:47
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  8 DEC 2026 17:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -756,144 +756,111 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `phv' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-
-[5] [6]
-<docs/figures/anivia-sheet-1.jpeg, id=41, 617.30624pt x 679.03688pt>
-File: docs/figures/anivia-sheet-1.jpeg Graphic file (type jpg)
-<use docs/figures/anivia-sheet-1.jpeg>
-Package pdftex.def Info: docs/figures/anivia-sheet-1.jpeg  used on input line 1
-66.
-(pdftex.def)             Requested size: 416.73909pt x 458.41301pt.
- [7 <./docs/figures/anivia-sheet-1.jpeg>]
-<docs/figures/anivia-sheet-2.jpeg, id=47, 584.1825pt x 674.52pt>
-File: docs/figures/anivia-sheet-2.jpeg Graphic file (type jpg)
-<use docs/figures/anivia-sheet-2.jpeg>
-Package pdftex.def Info: docs/figures/anivia-sheet-2.jpeg  used on input line 1
-71.
-(pdftex.def)             Requested size: 416.74243pt x 481.18716pt.
- [8 <./docs/figures/anivia-sheet-2.jpeg>]
-<docs/figures/anivia-sheet-3.jpeg, id=52, 615.0478pt x 632.3625pt>
-File: docs/figures/anivia-sheet-3.jpeg Graphic file (type jpg)
-<use docs/figures/anivia-sheet-3.jpeg>
-Package pdftex.def Info: docs/figures/anivia-sheet-3.jpeg  used on input line 1
-76.
-(pdftex.def)             Requested size: 416.73479pt x 428.46661pt.
- [9 <./docs/figures/anivia-sheet-3.jpeg>]
-<docs/figures/anivia-sheet-4.jpeg, id=57, 619.56468pt x 675.27281pt>
-File: docs/figures/anivia-sheet-4.jpeg Graphic file (type jpg)
-<use docs/figures/anivia-sheet-4.jpeg>
-Package pdftex.def Info: docs/figures/anivia-sheet-4.jpeg  used on input line 1
-81.
-(pdftex.def)             Requested size: 416.72276pt x 454.19238pt.
- [10 <./docs/figures/anivia-sheet-4.jpeg>]
-<docs/figures/anivia-formal-drawings.pdf, id=62, 597.50829pt x 845.0471pt>
+<docs/figures/anivia-formal-drawings.pdf, id=33, 597.50829pt x 845.0471pt>
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf  used on input
- line 185.
+ line 166.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf  used on input
- line 185.
+ line 166.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
-<docs/figures/anivia-formal-drawings.pdf, id=65, page=1, 597.50829pt x 845.0471
+<docs/figures/anivia-formal-drawings.pdf, id=36, page=1, 597.50829pt x 845.0471
 pt>
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 1>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page1 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 1>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page1 used o
-n input line 185.
+n input line 166.
+(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
+
+[5]
+File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
+<use docs/figures/anivia-formal-drawings.pdf, page 1>
+Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page1 used o
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 1>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page1 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 1>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page1 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
-File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
-<use docs/figures/anivia-formal-drawings.pdf, page 1>
-Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page1 used o
-n input line 185.
-(pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [11
-
-
-
-
-
+ [6
 
  <./docs/figures/anivia-formal-drawings.pdf>]
-<docs/figures/anivia-formal-drawings.pdf, id=95, page=2, 597.50829pt x 845.0471
+<docs/figures/anivia-formal-drawings.pdf, id=70, page=2, 597.50829pt x 845.0471
 pt>
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 2>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page2 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 2>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page2 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 2>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page2 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [12
+ [7
 
  <./docs/figures/anivia-formal-drawings.pdf>]
-<docs/figures/anivia-formal-drawings.pdf, id=100, page=3, 597.50829pt x 845.047
-1pt>
+<docs/figures/anivia-formal-drawings.pdf, id=76, page=3, 597.50829pt x 845.0471
+pt>
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 3>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page3 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 3>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page3 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 3>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page3 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [13
+ [8
 
  <./docs/figures/anivia-formal-drawings.pdf>]
-<docs/figures/anivia-formal-drawings.pdf, id=106, page=4, 597.50829pt x 845.047
-1pt>
+<docs/figures/anivia-formal-drawings.pdf, id=81, page=4, 597.50829pt x 845.0471
+pt>
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 4>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page4 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 4>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page4 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: docs/figures/anivia-formal-drawings.pdf Graphic file (type pdf)
 <use docs/figures/anivia-formal-drawings.pdf, page 4>
 Package pdftex.def Info: docs/figures/anivia-formal-drawings.pdf , page4 used o
-n input line 185.
+n input line 166.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [14
+ [9
 
- <./docs/figures/anivia-formal-drawings.pdf>] [15
+ <./docs/figures/anivia-formal-drawings.pdf>] [10
 
-] [16]
+] [11]
 (latex_build/01_patent_specification_corrected.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
@@ -904,11 +871,11 @@ ot changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 23885 strings out of 476182
- 449256 string characters out of 5795595
- 1940975 words of memory out of 5000000
- 45351 multiletter control sequences out of 15000+600000
- 573403 words of font info for 135 fonts, out of 8000000 for 9000
+ 23851 strings out of 476182
+ 448124 string characters out of 5795595
+ 1941975 words of memory out of 5000000
+ 45323 multiletter control sequences out of 15000+600000
+ 573355 words of font info for 134 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  84i,17n,93p,1030b,838s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/cm-super/sfbx1000.pfb></usr/share/texmf/
@@ -916,11 +883,11 @@ fonts/type1/public/cm-super/sfbx1095.pfb></usr/share/texmf/fonts/type1/public/c
 m-super/sfrm1095.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb
 ></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share
 /texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on latex_build/01_patent_specification_corrected.pdf (16 pages, 
-355015 bytes).
+Output written on latex_build/01_patent_specification_corrected.pdf (11 pages, 
+148537 bytes).
 PDF statistics:
- 156 PDF objects out of 1000 (max. 8388607)
- 113 compressed objects within 2 object streams
- 36 named destinations out of 1000 (max. 500000)
- 14404 words of extra memory for PDF output out of 17280 (max. 10000000)
+ 130 PDF objects out of 1000 (max. 8388607)
+ 97 compressed objects within 1 object stream
+ 31 named destinations out of 1000 (max. 500000)
+ 14384 words of extra memory for PDF output out of 14400 (max. 10000000)
 
