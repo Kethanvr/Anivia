@@ -1,0 +1,89 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=18mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\sheetheader}[1]{\begin{center}\textbf{ANIVIA -- Battery-Aware Pet Wellness Wearable with Digital Pet Passport}\\[2mm]Applicant(s): Kethan VR, Jyotsna G, Keerthi S, Dr Jagadishwari\hfill Sheet No.: #1\end{center}\hrulefill\vspace{8mm}}
+\newcommand{\figcaption}[1]{\vfill\begin{center}\textbf{#1}\end{center}}
+
+\begin{document}
+
+\sheetheader{1}
+\begin{center}
+\begin{tikzpicture}[scale=0.52, transform shape, node distance=13mm and 15mm, >=Latex, every node/.style={font=\large}, block/.style={draw, rounded corners, align=center, minimum width=42mm, minimum height=20mm}, arrow/.style={->, thick}]
+\node[block] (wearable) {Wearable node\\(100)\\GPS, inertial, temperature sensors};
+\node[block, right=of wearable] (controller) {Controller and local storage\\(1, 13)\\state selection};
+\node[block, right=of controller] (backend) {Backend system\\alerts, trends, recommendations};
+\node[block, right=of backend] (passport) {Digital Pet Passport\\Pet ID + Device ID\\controlled records};
+\draw[arrow] (wearable) -- (controller);
+\draw[arrow] (controller) -- (backend);
+\draw[arrow] (backend) -- (passport);
+\draw[arrow] (backend.south) to[out=-90,in=-90,looseness=1.5] (controller.south);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 9 -- Layered ANIVIA system architecture and event flow.}
+\clearpage
+
+\sheetheader{2}
+\begin{center}
+\begin{tikzpicture}[scale=0.72, transform shape, node distance=18mm and 22mm, >=Latex, every node/.style={font=\large}, state/.style={draw, rounded corners, align=center, minimum width=48mm, minimum height=18mm}, arrow/.style={->, thick}]
+\node[state] (safe) {Safe-zone state\\reduced location and communication};
+\node[state, right=of safe] (normal) {Normal tracking state\\scheduled updates};
+\node[state, right=of normal] (warning) {Boundary-warning state\\higher sampling and alerts};
+\node[state, below=of warning] (emergency) {Emergency tracking state\\priority location and alerts};
+\node[state, below=of safe] (offline) {Offline synchronization state\\local sequence records};
+\draw[arrow] (safe) -- (normal);
+\draw[arrow] (normal) -- (warning);
+\draw[arrow] (warning) -- (emergency);
+\draw[arrow] (emergency) -- (normal);
+\draw[arrow] (normal) -- (offline);
+\draw[arrow] (offline) -- (safe);
+\draw[arrow] (warning) to[bend left=22] (safe);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 10 -- Operating-state transitions controlled by geofence, battery, connectivity, and alert inputs.}
+\clearpage
+
+\sheetheader{3}
+\begin{center}
+\begin{tikzpicture}[scale=0.78, transform shape, node distance=18mm and 26mm, >=Latex, every node/.style={font=\large}, block/.style={draw, rounded corners, align=center, minimum width=50mm, minimum height=20mm}, decision/.style={draw, diamond, aspect=2.1, align=center, inner sep=2pt, minimum width=38mm}, arrow/.style={->, thick}]
+\node[block] (scan) {QR scan or\\authenticated login};
+\node[decision, right=of scan] (auth) {Access\\authorized?};
+\node[block, right=of auth] (limited) {Limited recovery\\profile};
+\node[block, below=of limited] (records) {Permitted health,\\travel, or veterinary records};
+\node[block, below=of scan] (log) {Access event\\and permission log};
+\draw[arrow] (scan) -- (auth);
+\draw[arrow] (auth) -- node[above]{NO} (limited);
+\draw[arrow] (auth) -- node[right]{YES} (records);
+\draw[arrow] (limited) -- (log);
+\draw[arrow] (records) -- (log);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 11 -- Controlled Pet Passport access flow.}
+\clearpage
+
+\sheetheader{4}
+\begin{center}
+\begin{tikzpicture}[scale=0.86, transform shape, >=Latex, every node/.style={font=\large}, part/.style={draw, align=center, minimum width=42mm, minimum height=22mm}, arrow/.style={->, thick}]
+\node[draw, rounded corners, minimum width=150mm, minimum height=105mm] (housing) {};
+\node[part, above=12mm of housing.south] (battery) {Rechargeable\\battery (6)\\3.7 V, 1000 mAh planned};
+\node[part, above=15mm of battery] (power) {Power controller\\and regulator\\(7, 8)};
+\node[part, left=24mm of power] (gps) {GPS module\\(3)\\NEO-6M planned};
+\node[part, right=24mm of power] (imu) {Inertial sensor\\(2)\\MPU6050 planned};
+\node[part, above=15mm of power] (mcu) {ESP32 controller\\(1)};
+\node[part, above left=13mm and 15mm of mcu] (oled) {OLED display\\(4)};
+\node[part, above right=13mm and 15mm of mcu] (buzzer) {Buzzer\\(5)};
+\draw[arrow] (battery) -- (power);
+\draw[arrow] (power) -- (mcu);
+\draw[arrow] (gps) -- (mcu);
+\draw[arrow] (imu) -- (mcu);
+\draw[arrow] (mcu) -- (oled);
+\draw[arrow] (mcu) -- (buzzer);
+\node[below=4mm of housing.south] {Wearable enclosure (100), planned illustrative embodiment};
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 12 -- Illustrative wearable component arrangement. Component values and enclosure dimensions are planned embodiments, not prototype test results.}
+
+\end{document}

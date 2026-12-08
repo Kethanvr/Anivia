@@ -134,6 +134,11 @@ zlibrarypositioning.code.tex)
 zlibraryshapes.geometric.code.tex
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshape
 s.geometric.code.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pdfpages.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pppdftex.def))
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
 (/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
 (/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
@@ -167,15 +172,23 @@ s.geometric.code.tex))
 [Loading MPS to PDF converter (version 2006.09.02).]
 ) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 (/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty)))
 (latex_build/01_patent_specification_corrected.out)
 (latex_build/01_patent_specification_corrected.out) [1{/var/lib/texmf/fonts/map
 /pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8
 r.enc}] [2] [3] [4] (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1phv.fd)
 [5] [6] [7 <./docs/figures/anivia-sheet-1.jpeg>] [8 <./docs/figures/anivia-shee
 t-2.jpeg>] [9 <./docs/figures/anivia-sheet-3.jpeg>] [10 <./docs/figures/anivia-
-sheet-4.jpeg>] [11] [12] (latex_build/01_patent_specification_corrected.aux) )<
-/usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/t
-exlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on latex_build/01_patent_specification_corrected.pdf (12 pages, 
-255862 bytes).
+sheet-4.jpeg>] [11 <./docs/figures/anivia-formal-drawings.pdf>] [12 <./docs/fig
+ures/anivia-formal-drawings.pdf>] [13 <./docs/figures/anivia-formal-drawings.pd
+f>] [14 <./docs/figures/anivia-formal-drawings.pdf>] [15] [16]
+(latex_build/01_patent_specification_corrected.aux) )</usr/share/texmf/fonts/ty
+pe1/public/cm-super/sfbx1095.pfb></usr/share/texmf/fonts/type1/public/cm-super/
+sfrm1095.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr/s
+hare/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
+Output written on latex_build/01_patent_specification_corrected.pdf (16 pages, 
+336089 bytes).
 Transcript written on latex_build/01_patent_specification_corrected.log.
