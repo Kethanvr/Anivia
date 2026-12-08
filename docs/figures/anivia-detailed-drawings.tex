@@ -2,7 +2,7 @@
 \usepackage[a4paper,top=42mm,left=42mm,bottom=32mm,right=32mm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,backgrounds,fit}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \newcommand{\sheetheader}[1]{%
@@ -10,7 +10,7 @@
   \noindent\makebox[\textwidth][l]{Applicant(s): Kethan VR, Jyotsna G, Keerthi S, Dr Jagadishwari\hfill Sheet No.: #1}\\[-1mm]
   \hrulefill\\[10mm]}
 \newcommand{\signatureline}{\vfill\hfill Signature: \rule{35mm}{0.4pt}}
-\newcommand{\figcaption}[1]{\vspace{10mm}\begin{center}\textbf{#1}\end{center}}
+\newcommand{\figcaption}[1]{\vspace{10mm}\begin{center}\small\textbf{#1}\end{center}}
 
 \begin{document}
 
@@ -35,11 +35,10 @@
 
 \sheetheader{2}
 \begin{center}
-\begin{tikzpicture}[scale=0.64,transform shape,>=Latex,
+\begin{tikzpicture}[scale=0.58,transform shape,>=Latex,
   every node/.style={font=\large},
   part/.style={draw,align=center,minimum width=45mm,minimum height=20mm},
   arrow/.style={->,thick}]
-\node[draw,rounded corners,minimum width=125mm,minimum height=112mm] (housing) {};
 \node[part] (battery) {Rechargeable battery\\(6)};
 \node[part,above=12mm of battery] (power) {Power controller\\and regulator (7, 8)};
 \node[part,above=12mm of power] (controller) {Embedded controller\\and local storage (1, 13)};
@@ -51,6 +50,9 @@
 \draw[arrow] (gps) -- (controller);
 \draw[arrow] (imu) -- (controller);
 \draw[arrow] (controller) -- (display);
+\begin{scope}[on background layer]
+\node[draw, rounded corners, inner sep=12mm, fit=(battery)(power)(controller)(gps)(imu)(display)] (housing) {};
+\end{scope}
 \node[below=4mm of housing.south] {Wearable enclosure (100)};
 \end{tikzpicture}
 \end{center}
