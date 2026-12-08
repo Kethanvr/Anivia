@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  8 DEC 2026 17:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.5.19)  8 DEC 2026 17:41
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -513,12 +513,12 @@ Here is how much of TeX's memory you used:
  35578 multiletter control sequences out of 15000+600000
  562224 words of font info for 42 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 102i,7n,107p,491b,905s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 102i,7n,107p,491b,903s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/cm-super/sfbx1000.pfb></usr/share/texmf/
 fonts/type1/public/cm-super/sfbx1095.pfb></usr/share/texmf/fonts/type1/public/c
 m-super/sfrm1095.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb
 >
-Output written on latex_build/anivia-detailed-drawings.pdf (5 pages, 101218 byt
+Output written on latex_build/anivia-detailed-drawings.pdf (5 pages, 101212 byt
 es).
 PDF statistics:
  44 PDF objects out of 1000 (max. 8388607)
