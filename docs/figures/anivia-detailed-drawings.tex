@@ -24,9 +24,9 @@
 \node[view,right=22mm of front] (side) {Side view\\strap or collar\\interface};
 \node[view,below=24mm of front] (rear) {Rear view\\sensor contact\\and charging access};
 \node[view,below=24mm of side] (mount) {Mounting region\\device retention\\and service access};
-\draw[arrow] (front) -- node[above]{housing relation} (side);
-\draw[arrow] (front) -- node[left]{sensor-facing side} (rear);
-\draw[arrow] (side) -- node[right]{attachment relation} (mount);
+\draw[arrow] (front) -- node[above=2mm,font=\small]{housing relation} (side);
+\draw[arrow] (front) -- node[left=2mm,font=\small]{sensor-facing side} (rear);
+\draw[arrow] (side) -- node[right=2mm,font=\small]{attachment relation} (mount);
 \end{tikzpicture}
 \end{center}
 \figcaption{FIG. 13 -- Illustrative exterior and mounting views of the ANIVIA wearable enclosure.}
