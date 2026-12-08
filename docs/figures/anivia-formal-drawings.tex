@@ -2,13 +2,13 @@
 \usepackage[margin=18mm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,backgrounds,fit}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \newcommand{\sheetheader}[1]{\begin{center}\textbf{ANIVIA -- Battery-Aware Pet Wellness Wearable with Digital Pet Passport}\\[2mm]Applicant(s): Kethan VR, Jyotsna G, Keerthi S, Dr Jagadishwari\hfill Sheet No.: #1\end{center}\hrulefill\vspace{8mm}}
 % Keep each caption visually attached to its drawing instead of pushing it to
 % the bottom of the sheet, where a PDF viewer can make it look detached.
-\newcommand{\figcaption}[1]{\vspace{10mm}\begin{center}\textbf{#1}\end{center}}
+\newcommand{\figcaption}[1]{\vspace{10mm}\begin{center}\small\textbf{#1}\end{center}}
 
 \begin{document}
 
@@ -68,9 +68,8 @@
 
 \sheetheader{4}
 \begin{center}
-\begin{tikzpicture}[scale=0.86, transform shape, >=Latex, every node/.style={font=\large}, part/.style={draw, align=center, minimum width=42mm, minimum height=22mm}, arrow/.style={->, thick}]
-\node[draw, rounded corners, minimum width=150mm, minimum height=105mm] (housing) {};
-\node[part, above=12mm of housing.south] (battery) {Rechargeable\\battery (6)\\3.7 V, 1000 mAh planned};
+\begin{tikzpicture}[scale=0.82, transform shape, >=Latex, every node/.style={font=\large}, part/.style={draw, align=center, minimum width=42mm, minimum height=22mm}, arrow/.style={->, thick}]
+\node[part] (battery) {Rechargeable\\battery (6)\\3.7 V, 1000 mAh planned};
 \node[part, above=15mm of battery] (power) {Power controller\\and regulator\\(7, 8)};
 \node[part, left=24mm of power] (gps) {GPS module\\(3)\\NEO-6M planned};
 \node[part, right=24mm of power] (imu) {Inertial sensor\\(2)\\MPU6050 planned};
@@ -83,6 +82,9 @@
 \draw[arrow] (imu) -- (mcu);
 \draw[arrow] (mcu) -- (oled);
 \draw[arrow] (mcu) -- (buzzer);
+\begin{scope}[on background layer]
+\node[draw, rounded corners, inner sep=12mm, fit=(battery)(power)(gps)(imu)(mcu)(oled)(buzzer)] (housing) {};
+\end{scope}
 \node[below=4mm of housing.south] {Wearable enclosure (100), planned illustrative embodiment};
 \end{tikzpicture}
 \end{center}
