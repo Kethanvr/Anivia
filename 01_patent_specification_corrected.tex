@@ -76,12 +76,12 @@ Each event record contains the Pet ID, Device ID, event type, timestamp, selecte
 
 The recommendation routine first filters and timestamps sensor observations, derives activity and rest features over a selected time window, compares those features with a pet-specific baseline, and applies configurable deviation thresholds. It then creates a wellness prompt containing the observed trend, comparison period, confidence or data-quality indicator, and suggested owner or veterinary review. The routine does not issue a veterinary diagnosis or replace clinical examination.
 
+\clearpage
 \specheading{TECHNICAL FIGURES}
 The following explanatory diagrams illustrate the technical relationships that support the disclosed combination. Formal black-and-white drawing sheets for the planned embodiment are appended below.
 
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[scale=0.78, transform shape, node distance=7mm and 8mm, >=Latex, every node/.style={font=\small}, block/.style={draw, rounded corners, align=center, minimum width=29mm, minimum height=13mm}, arrow/.style={->, thick}]
+\begin{center}
+\begin{tikzpicture}[scale=0.58, transform shape, node distance=5mm and 6mm, >=Latex, every node/.style={font=\scriptsize}, block/.style={draw, rounded corners, align=center, minimum width=27mm, minimum height=11mm}, arrow/.style={->, thick}]
 \node[block] (wearable) {Wearable hardware\\GPS, inertial,\\temperature sensors};
 \node[block, right=of wearable] (firmware) {Embedded controller\\state selection\\local event storage};
 \node[block, right=of firmware] (backend) {Application/backend\\alerts, trends,\\recommendations};
@@ -91,12 +91,10 @@ The following explanatory diagrams illustrate the technical relationships that s
 \draw[arrow] (backend) -- (passport);
 \draw[arrow] (backend.south) to[out=-90,in=-90,looseness=1.45] (firmware.south);
 \end{tikzpicture}
-\caption{FIG 6: ANIVIA architecture and event flow.}
-\end{figure}
+\\[-1mm]{\scriptsize Figure 1: FIG 6: ANIVIA architecture and event flow.}
 
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[node distance=9mm and 11mm, >=Latex, every node/.style={font=\small}, state/.style={draw, rounded corners, align=center, minimum width=31mm, minimum height=11mm}, arrow/.style={->, thick}]
+\vspace{4mm}
+\begin{tikzpicture}[scale=0.62, transform shape, node distance=7mm and 9mm, >=Latex, every node/.style={font=\scriptsize}, state/.style={draw, rounded corners, align=center, minimum width=29mm, minimum height=10mm}, arrow/.style={->, thick}]
 \node[state] (safe) {Safe-zone\\reduced tracking};
 \node[state, right=of safe] (normal) {Normal tracking\\scheduled updates};
 \node[state, right=of normal] (warning) {Boundary warning\\higher sampling};
@@ -110,12 +108,10 @@ The following explanatory diagrams illustrate the technical relationships that s
 \draw[arrow] (offline) -- (safe);
 \draw[arrow] (warning) to[bend left=20] (safe);
 \end{tikzpicture}
-\caption{FIG 7: Operating-state transition logic controlled by geofence, battery, connectivity, and alert inputs.}
-\end{figure}
+\\[-1mm]{\scriptsize Figure 2: FIG 7: Operating-state transition logic controlled by geofence, battery, connectivity, and alert inputs.}
 
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[node distance=8mm and 13mm, >=Latex, every node/.style={font=\small}, block/.style={draw, rounded corners, align=center, minimum width=34mm, minimum height=12mm}, decision/.style={draw, diamond, aspect=2, align=center, inner sep=1pt}, arrow/.style={->, thick}]
+\vspace{4mm}
+\begin{tikzpicture}[scale=0.62, transform shape, node distance=7mm and 10mm, >=Latex, every node/.style={font=\scriptsize}, block/.style={draw, rounded corners, align=center, minimum width=30mm, minimum height=11mm}, decision/.style={draw, diamond, aspect=2, align=center, inner sep=1pt}, arrow/.style={->, thick}]
 \node[block] (scan) {QR scan or\\authenticated login};
 \node[decision, right=of scan] (auth) {Access\\authorized?};
 \node[block, right=of auth] (limited) {Limited recovery\\profile};
@@ -127,8 +123,8 @@ The following explanatory diagrams illustrate the technical relationships that s
 \draw[arrow] (limited) -- (log);
 \draw[arrow] (records) -- (log);
 \end{tikzpicture}
-\caption{FIG 8: Controlled Pet Passport access flow.}
-\end{figure}
+\\[-1mm]{\scriptsize Figure 3: FIG 8: Controlled Pet Passport access flow.}
+\end{center}
 
 \clearpage
 \specheading{OBJECTS OF THE INVENTION}
