@@ -6,7 +6,9 @@
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \newcommand{\sheetheader}[1]{\begin{center}\textbf{ANIVIA -- Battery-Aware Pet Wellness Wearable with Digital Pet Passport}\\[2mm]Applicant(s): Kethan VR, Jyotsna G, Keerthi S, Dr Jagadishwari\hfill Sheet No.: #1\end{center}\hrulefill\vspace{8mm}}
-\newcommand{\figcaption}[1]{\vfill\begin{center}\textbf{#1}\end{center}}
+% Keep each caption visually attached to its drawing instead of pushing it to
+% the bottom of the sheet, where a PDF viewer can make it look detached.
+\newcommand{\figcaption}[1]{\vspace{10mm}\begin{center}\textbf{#1}\end{center}}
 
 \begin{document}
 
