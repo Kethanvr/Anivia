@@ -1,0 +1,141 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[a4paper,top=38mm,left=38mm,bottom=30mm,right=30mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\sheetheader}[1]{%
+  \begin{center}\textbf{ANIVIA -- Engineering Reference Drawings}\end{center}
+  \noindent\makebox[\textwidth][l]{Applicant(s): Kethan VR, Jyotsna G, Keerthi S, Dr Jagadishwari\hfill Sheet No.: #1}\\[-1mm]
+  \hrulefill\\[9mm]}
+\newcommand{\signatureline}{\vfill\hfill Signature: \rule{35mm}{0.4pt}}
+\newcommand{\figcaption}[1]{\vspace{9mm}\begin{center}\textbf{#1}\end{center}}
+\newcommand{\tbc}{TBC}
+
+\begin{document}
+
+\sheetheader{1}
+\begin{center}
+\begin{tikzpicture}[scale=0.78,transform shape,>=Latex,
+  every node/.style={font=\small},
+  body/.style={draw,rounded corners,align=center,minimum width=86mm,minimum height=34mm},
+  view/.style={draw,align=center,minimum width=31mm,minimum height=20mm},
+  dim/.style={<->,thin}]
+\node[body] (body) {Wearable enclosure (100)\\final length, width, and height: \tbc after prototype validation};
+\node[view,above left=18mm and 10mm of body] (front) {Front\\display and\\alert interface};
+\node[view,above right=18mm and 10mm of body] (rear) {Rear\\sensor-facing\\surface};
+\node[view,below left=18mm and 10mm of body] (side) {Side\\charging\\interface};
+\node[view,below right=18mm and 10mm of body] (mount) {Mounting\\strap or collar\\interface};
+\draw[->,thick] (front) -- (body);
+\draw[->,thick] (rear) -- (body);
+\draw[->,thick] (side) -- (body);
+\draw[->,thick] (mount) -- (body);
+\draw[dim] ($(body.south west)+(0,-9mm)$) -- node[below]{overall width: \tbc} ($(body.south east)+(0,-9mm)$);
+\draw[dim] ($(body.south east)+(9mm,0)$) -- node[right]{overall height: \tbc} ($(body.north east)+(9mm,0)$);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 18 -- Engineering reference views and dimensional placeholders for the ANIVIA enclosure.}
+\signatureline
+\clearpage
+
+\sheetheader{2}
+\begin{center}
+\begin{tikzpicture}[scale=0.72,transform shape,>=Latex,
+  every node/.style={font=\small},
+  part/.style={draw,align=center,minimum width=35mm,minimum height=18mm},
+  arrow/.style={->,thick}]
+\node[draw,rounded corners,minimum width=112mm,minimum height=118mm] (housing) {};
+\node[part] (battery) {Battery pack\\3.7 V, 1000 mAh\\planned};
+\node[part,above=10mm of battery] (power) {Power regulation\\and protection};
+\node[part,above=10mm of power] (pcb) {Controller PCB\\ESP32 planned};
+\node[part,left=22mm of pcb] (gps) {GPS module\\NEO-6M planned};
+\node[part,right=22mm of pcb] (imu) {Inertial sensor\\MPU6050 planned};
+\node[part,above=10mm of pcb] (ui) {OLED and buzzer\\local interface};
+\draw[arrow] (battery) -- (power);
+\draw[arrow] (power) -- (pcb);
+\draw[arrow] (gps) -- (pcb);
+\draw[arrow] (imu) -- (pcb);
+\draw[arrow] (pcb) -- (ui);
+\node[below=4mm of housing.south] {internal service arrangement; final PCB and clearances: \tbc};
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 19 -- Engineering reference arrangement of the PCB, power subsystem, sensors, and user-interface components.}
+\signatureline
+\clearpage
+
+\sheetheader{3}
+\begin{center}
+\begin{tikzpicture}[scale=0.78,transform shape,>=Latex,
+  every node/.style={font=\small},
+  terminal/.style={draw,rounded corners,align=center,minimum width=38mm,minimum height=18mm},
+  block/.style={draw,align=center,minimum width=42mm,minimum height=18mm},
+  arrow/.style={->,thick}]
+\node[terminal] (battery) {Rechargeable battery\\nominal voltage and capacity\\to be validated};
+\node[block,right=of battery] (protection) {Protection and\\charging controller};
+\node[block,right=of protection] (reg) {Regulated rails\\for controller and sensors};
+\node[block,below=20mm of reg] (mcu) {ESP32 controller\\power-state control};
+\node[block,left=of mcu] (sensors) {GPS, inertial,\\temperature sensing};
+\node[terminal,left=of sensors] (charge) {External charging\\connector or dock\\interface to be selected};
+\draw[arrow] (charge) -- (protection);
+\draw[arrow] (battery) -- (protection);
+\draw[arrow] (protection) -- (reg);
+\draw[arrow] (reg) -- (mcu);
+\draw[arrow] (sensors) -- (mcu);
+\draw[arrow] (mcu) to[bend left=24] node[right]{state and load control} (reg);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 20 -- Engineering reference power, charging, regulation, and sensor interface architecture.}
+\signatureline
+\clearpage
+
+\sheetheader{4}
+\begin{center}
+\begin{tikzpicture}[scale=0.70,transform shape,>=Latex,
+  every node/.style={font=\small},
+  block/.style={draw,rounded corners,align=center,minimum width=40mm,minimum height=18mm},
+  arrow/.style={->,thick}]
+\node[block] (mcu) {Embedded controller\\local event queue};
+\node[block,right=of mcu] (radio) {Communication interface\\cellular, Wi-Fi, or gateway\\selection to be validated};
+\node[block,right=of radio] (backend) {Backend API\\event ingestion and alerts};
+\node[block,below=22mm of backend] (passport) {Digital Pet Passport\\role-controlled records};
+\node[block,left=of passport] (owner) {Owner or authorized\\veterinary access};
+\node[block,left=of owner] (recovery) {Limited recovery\\profile};
+\draw[arrow] (mcu) -- (radio);
+\draw[arrow] (radio) -- (backend);
+\draw[arrow] (backend) -- (passport);
+\draw[arrow] (passport) -- (owner);
+\draw[arrow] (passport) -- (recovery);
+\draw[arrow] (backend) to[bend left=30] (mcu);
+\node[below=13mm of radio] {protocols, message format, retry limits, and authentication method: \tbc};
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 21 -- Engineering reference communication, synchronization, and controlled-record interfaces.}
+\signatureline
+\clearpage
+
+\sheetheader{5}
+\begin{center}
+\begin{tikzpicture}[scale=0.76,transform shape,>=Latex,
+  every node/.style={font=\small},
+  block/.style={draw,rounded corners,align=center,minimum width=40mm,minimum height=18mm},
+  decision/.style={draw,diamond,aspect=2.0,align=center,inner sep=2pt,minimum width=38mm},
+  arrow/.style={->,thick}]
+\node[block] (inspect) {Service access\\inspection or charging};
+\node[decision,below=17mm of inspect] (safe) {Safe to\\open?};
+\node[block,left=28mm of safe] (locked) {Keep enclosure\\secured and log event};
+\node[block,right=28mm of safe] (open) {Open service path\\without disturbing sensors};
+\node[block,below=20mm of open] (replace) {Battery or module\\replacement procedure\\to be validated};
+\node[block,below=20mm of locked] (close) {Close enclosure\\verify seal and retention};
+\draw[arrow] (inspect) -- (safe);
+\draw[arrow] (safe) -- node[above]{NO} (locked);
+\draw[arrow] (safe) -- node[above]{YES} (open);
+\draw[arrow] (open) -- (replace);
+\draw[arrow] (replace) -- (close);
+\draw[arrow] (close) to[bend left=22] (inspect);
+\end{tikzpicture}
+\end{center}
+\figcaption{FIG. 22 -- Engineering reference mounting, charging, service-access, and maintenance sequence.}
+\signatureline
+
+\end{document}
