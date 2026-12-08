@@ -16,7 +16,7 @@
 
 \sheetheader{1}
 \begin{center}
-\begin{tikzpicture}[scale=0.82,transform shape,>=Latex,
+\begin{tikzpicture}[scale=0.95,transform shape,>=Latex,
   every node/.style={font=\large},
   view/.style={draw,rounded corners,align=center,minimum width=42mm,minimum height=28mm},
   arrow/.style={->,thick}]
@@ -35,16 +35,16 @@
 
 \sheetheader{2}
 \begin{center}
-\begin{tikzpicture}[scale=0.58,transform shape,>=Latex,
+\begin{tikzpicture}[scale=0.68,transform shape,>=Latex,
   every node/.style={font=\large},
-  part/.style={draw,align=center,minimum width=45mm,minimum height=20mm},
+  part/.style={draw,align=center,minimum width=38mm,minimum height=20mm},
   arrow/.style={->,thick}]
 \node[part] (battery) {Rechargeable battery\\(6)};
-\node[part,above=12mm of battery] (power) {Power controller\\and regulator (7, 8)};
-\node[part,above=12mm of power] (controller) {Embedded controller\\and local storage (1, 13)};
-\node[part,left=24mm of controller] (gps) {GPS module (3)};
-\node[part,right=24mm of controller] (imu) {Inertial sensor (2)};
-\node[part,above=12mm of controller] (display) {OLED display (4)\\and buzzer (5)};
+\node[part,above=10mm of battery] (power) {Power controller\\and regulator (7, 8)};
+\node[part,above=10mm of power] (controller) {Embedded controller\\and local storage (1, 13)};
+\node[part,left=20mm of controller] (gps) {GPS module (3)};
+\node[part,right=20mm of controller] (imu) {Inertial sensor (2)};
+\node[part,above=10mm of controller] (display) {OLED display (4)\\and buzzer (5)};
 \draw[arrow] (battery) -- (power);
 \draw[arrow] (power) -- (controller);
 \draw[arrow] (gps) -- (controller);
@@ -62,7 +62,7 @@
 
 \sheetheader{3}
 \begin{center}
-\begin{tikzpicture}[scale=0.78,transform shape,>=Latex,
+\begin{tikzpicture}[scale=0.82,transform shape,>=Latex,
   every node/.style={font=\large},
   block/.style={draw,rounded corners,align=center,minimum width=48mm,minimum height=22mm},
   decision/.style={draw,diamond,aspect=2.0,align=center,inner sep=2pt,minimum width=42mm},
@@ -88,9 +88,9 @@
 
 \sheetheader{4}
 \begin{center}
-\begin{tikzpicture}[scale=0.70,transform shape,>=Latex,
+\begin{tikzpicture}[scale=0.72,transform shape,>=Latex,
   every node/.style={font=\large},
-  block/.style={draw,rounded corners,align=center,minimum width=43mm,minimum height=21mm},
+  block/.style={draw,rounded corners,align=center,minimum width=38mm,minimum height=21mm},
   arrow/.style={->,thick}]
 \node[block] (sensors) {Sensor observations\\location, motion, temperature};
 \node[block,right=of sensors] (features) {Embedded processing\\features and event selection};
@@ -113,18 +113,18 @@
 
 \sheetheader{5}
 \begin{center}
-\begin{tikzpicture}[scale=0.60,transform shape,>=Latex,
+\begin{tikzpicture}[scale=0.72,transform shape,>=Latex,
   every node/.style={font=\large},
-  block/.style={draw,rounded corners,align=center,minimum width=45mm,minimum height=22mm},
-  decision/.style={draw,diamond,aspect=2.0,align=center,inner sep=2pt,minimum width=42mm},
+  block/.style={draw,rounded corners,align=center,minimum width=40mm,minimum height=22mm},
+  decision/.style={draw,diamond,aspect=2.0,align=center,inner sep=2pt,minimum width=38mm},
   arrow/.style={->,thick}]
 \node[block] (inputs) {Geofence, battery,\\connectivity, and alert inputs};
 \node[decision,below=18mm of inputs] (boundary) {Boundary or\\alert event?};
-\node[block,left=28mm of boundary] (normal) {Normal tracking\\scheduled updates};
-\node[block,right=28mm of boundary] (warning) {Warning tracking\\higher sampling and alert};
+\node[block,left=24mm of boundary] (normal) {Normal tracking\\scheduled updates};
+\node[block,right=24mm of boundary] (warning) {Warning tracking\\higher sampling and alert};
 \node[decision,below=22mm of boundary] (emergency) {Emergency or\\critical battery?};
-\node[block,left=28mm of emergency] (offline) {Offline/local\\sequence storage};
-\node[block,right=28mm of emergency] (priority) {Priority location\\and notification};
+\node[block,left=24mm of emergency] (offline) {Offline/local\\sequence storage};
+\node[block,right=24mm of emergency] (priority) {Priority location\\and notification};
 \draw[arrow] (inputs) -- (boundary);
 \draw[arrow] (boundary) -- node[above]{NO} (normal);
 \draw[arrow] (boundary) -- node[above]{YES} (warning);
