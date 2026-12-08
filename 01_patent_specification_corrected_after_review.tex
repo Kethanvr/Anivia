@@ -1,0 +1,193 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{array,tabularx}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage{pdfpages}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=*}
+\newcommand{\specheading}[1]{\par\medskip\noindent\textbf{#1}\par\smallskip}
+
+\begin{document}
+
+\begin{center}
+FORM 2\\
+THE PATENT ACT 1970 (39 of 1970)\\
+\&\\
+The Patents Rules, 2003 PROVISIONAL SPECIFICATION\\
+(See section 10 and M.13)
+\end{center}
+
+\specheading{1. TITLE OF THE INVENTION}
+\textbf{ANIVIA -- Battery-Aware Pet Wellness Wearable with Digital Pet Passport.}
+
+\specheading{2. APPLICANT(S)}
+Name: Kethan VR, Jyotsna G, Keerthi S, Dr Jagadishwari\\
+Nationality: Indian\\
+Address: Department of Information Science and Engineering, CMR Institute of Technology, \#132, ITPL Road, AECS Layout, Kundalahalli, Bengaluru, Karnataka -- 560037, India.
+
+\specheading{3. PREAMBLE TO THE DESCRIPTION}
+The following specification describes the invention.
+
+\specheading{FIELD OF INVENTION}
+This invention relates to the structural design of an integrated physical-to-digital hardware enclosure and electronic routing subsystem optimized for domestic companion animals, including dogs and cats. More particularly, the present invention relates to an interconnected multi-sensor tracking wearable device equipped with hardwired edge state-machines, hardware-level frequency switches, and a solid-state data allocation framework that unifies physical movement logs, structural health telemetry, and verifiable mechanical memory passport modules into distinct diagnostic data streams and physical security parameters.
+
+\specheading{BACKGROUND OF INVENTION}
+The management and structural security monitoring of domestic animals in high-density urban environments present distinct technical challenges, specifically regarding containment enforcement, early epidemiological detection, and lifecycle data integrity. Existing tracking systems frequently rely on passive mechanical identification plates, localized short-range radio frequency tags, or active cellular communication systems. However, standard active cellular communication frameworks operate on unoptimized, continuous hardware cycles that trigger severe battery exhaustion, frequently disabling the tracking device during active recovery operations.
+
+Furthermore, current physiological telemetry setups for animals are heavily reactive. Pet owners and veterinary practitioners lack the hardware means to continuously parse subtle shifts in core thermal baselines, localized rest distribution patterns, or rotational kinetic energy trends. Consequently, systemic health deviations are typically detected only after acute clinical degradation occurs.
+
+This issue is amplified by systemic data fragmentation across decentralized systems, including unlinked databases, instant messaging threads, and transient paper records. This lack of centralized hardware logging can lead to data loss during cross-border transit or critical medical interventions. Conventional tracking accessories fail to provide automated, hardware-managed power scaling governed by geographic boundary triggers, nor do they link real-time biometric streams to a controlled digital identity record. The present invention addresses these technical limitations by establishing an integrated system executing localized boundary power states and recording sensor metrics directly to a unified digital identification registry.
+
+\specheading{SUMMARY OF INVENTION}
+To address the operational constraints identified in previous configurations, the present invention introduces a modular, structurally self-contained kinetic logging and power-managed telemetry apparatus configured for continuous operations in resource-constrained environments. The system establishes a multi-tiered structural deployment operating across three functional planes designated as Anivia Track, Anivia Sense, and Anivia Passport.
+
+The architecture is implemented via a compact physical layout divided into two primary sub-assemblies: a Central Sensor and Processing Deck (101) and an Autonomous Power Logistics Matrix (102). To maximize battery longevity across extended deployment timelines, the processing configuration utilizes a localized hardware comparator loop that dynamically throttles transceiver transmission frequencies when coordinates match an encrypted safe-zone spatial matrix.
+
+Concurrently, the onboard multi-axis orientation alignment arrangement monitors rotational and linear acceleration variables against rolling mechanical thresholds to identify movement changes that may warrant attention. The resulting telemetry streams are routed through authenticated device-to-backend communication to a controlled digital identity record containing authorized clinical logs and travel documentation.
+
+\specheading{SYSTEM ARCHITECTURE AND OPERATING MODES}
+The system is organized into four cooperating layers: a wearable hardware layer, an embedded firmware layer, a connected application and backend layer, and a centralized ANIVIA Pet Passport layer. The wearable hardware layer collects location, movement, temperature, and optional physiological data. The embedded firmware layer controls sensors, power states, local storage, the OLED display, and the buzzer. The application and backend layer provides tracking, alerts, trend visualization, and document management. The Pet Passport layer associates a unique Pet ID with a linked Device ID and authorized health, identity, and travel records.
+
+The wearable controller selects an operating state according to geofence status, battery condition, connectivity, and alert conditions. In a safe-zone state, the controller reduces location and communication activity while continuing periodic sensor checks. In a normal tracking state, it transmits scheduled location and activity events. In a boundary-warning state, it increases location sampling and generates local and remote alerts. In an emergency tracking state, it prioritizes frequent location updates and alert delivery. In an offline state, it stores timestamped events locally and synchronizes them when communication is restored.
+
+Reference numeral 100 denotes the outer housing of the ANIVIA wearable device, which contains or supports the controller, sensors, power circuit, battery, display, and buzzer.
+
+\specheading{ANIVIA PET PASSPORT AND CONTROLLED ACCESS}
+The ANIVIA Pet Passport is a centralized digital identity record for the animal rather than merely a printed QR code. Each record is associated with a unique Pet ID, a linked wearable Device ID, an owner account, and configurable access roles. The record may contain medical history, vaccination records, medication and allergy information, sensor summaries, location and travel history, veterinary documents, and travel certificates.
+
+A QR code on the wearable or an associated identity tag provides an entry point to the Pet Passport. A public scan may expose only limited recovery information, while health and travel documents require authenticated access. Owners, family members, veterinarians, and travel authorities may receive different permissions. Access events may be logged, permissions may be revoked, and the owner may activate a limited lost-pet profile without exposing the complete medical record.
+
+\specheading{AI-ASSISTED HEALTH RECOMMENDATIONS}
+The application and backend may analyze a pet's sensor history against an individualized baseline constructed from the pet's own activity and health trends. The system may identify changes such as reduced activity, unusual rest duration, or a sustained temperature trend and generate an explanatory recommendation for review by the owner or a veterinarian. The recommendation system is intended to support early review and is not a substitute for veterinary diagnosis.
+
+\specheading{TECHNICAL OPERATION AND EVENT RECORDING}
+For each operating cycle, the controller receives a location result, battery state, communication state, alert state, and timestamp. A state-selection routine evaluates these inputs in a defined order: an emergency alert has priority, a validated boundary breach has the next priority, loss of communication selects offline synchronization, low battery inside a safe zone selects reduced tracking, and all other conditions select normal tracking. The selected state controls at least one of GPS sampling interval, wireless transmission interval, sensor sampling interval, display status, or buzzer status.
+
+Each event record contains the Pet ID, Device ID, event type, timestamp, selected operating state, relevant sensor values, and synchronization status. When communication is unavailable, the event is stored in local non-volatile memory with a sequence number. When communication returns, the backend accepts records in sequence order, rejects duplicate sequence numbers, and associates accepted records with the Pet Passport. This event structure links the physical state transition to the digital record without treating a generic GPS location or generic health value as the inventive feature.
+
+\textbf{Technical distinction.} The proposed protection is not based on GPS, sensors, a pet collar, QR identification, or health records considered separately. It is based on their defined relationship: an ordered controller state sequence prioritizes emergency and boundary conditions, selects local sequence recording when communication is unavailable, selects reduced tracking when battery is low in a safe zone, and otherwise selects normal tracking. The selected state changes a sensing or communication parameter, and the resulting event is synchronized in order with duplicate rejection and linked to a role-controlled Pet Passport. An individualized activity or sensor baseline may additionally generate a non-diagnostic wellness prompt for owner or veterinary review.
+
+The recommendation routine first filters and timestamps sensor observations, derives activity and rest features over a selected time window, compares those features with a pet-specific baseline, and applies configurable deviation thresholds. It then creates a wellness prompt containing the observed trend, comparison period, confidence or data-quality indicator, and suggested owner or veterinary review. The routine does not issue a veterinary diagnosis or replace clinical examination.
+
+\clearpage
+\specheading{TECHNICAL FIGURES}
+The following explanatory diagrams illustrate the technical relationships that support the disclosed combination. Formal black-and-white drawing sheets for the planned embodiment are appended below.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.95, transform shape, node distance=5mm and 6mm, >=Latex, every node/.style={font=\small}, block/.style={draw, rounded corners, align=center, minimum width=27mm, minimum height=11mm}, arrow/.style={->, thick}]
+\node[block] (wearable) {Wearable hardware\\GPS, inertial,\\temperature sensors};
+\node[block, right=of wearable] (firmware) {Embedded controller\\state selection\\local event storage};
+\node[block, right=of firmware] (backend) {Application/backend\\alerts, trends,\\recommendations};
+\node[block, right=of backend] (passport) {ANIVIA Pet Passport\\Pet ID + Device ID\\role-controlled records};
+\draw[arrow] (wearable) -- (firmware);
+\draw[arrow] (firmware) -- (backend);
+\draw[arrow] (backend) -- (passport);
+\draw[arrow] (backend.south) to[out=-90,in=-90,looseness=1.45] (firmware.south);
+\end{tikzpicture}
+\\[-1mm]{\scriptsize Figure 1: FIG 6: ANIVIA architecture and event flow.}
+
+\vspace{4mm plus 1fill}
+\begin{tikzpicture}[scale=1.15, transform shape, node distance=7mm and 9mm, >=Latex, every node/.style={font=\small}, state/.style={draw, rounded corners, align=center, minimum width=29mm, minimum height=10mm}, arrow/.style={->, thick}]
+\node[state] (safe) {Safe-zone\\reduced tracking};
+\node[state, right=of safe] (normal) {Normal tracking\\scheduled updates};
+\node[state, right=of normal] (warning) {Boundary warning\\higher sampling};
+\node[state, below=of warning] (emergency) {Emergency tracking\\priority alerts};
+\node[state, below=of safe] (offline) {Offline sync\\local sequence records};
+\draw[arrow] (safe) -- (normal);
+\draw[arrow] (normal) -- (warning);
+\draw[arrow] (warning) -- (emergency);
+\draw[arrow] (emergency) -- (normal);
+\draw[arrow] (normal) -- (offline);
+\draw[arrow] (offline) -- (safe);
+\draw[arrow] (warning) to[bend left=20] (safe);
+\end{tikzpicture}
+\\[4mm]{\scriptsize Figure 2: FIG 7: Operating-state transition logic controlled by geofence, battery, connectivity, and alert inputs.}
+
+\vspace{4mm plus 1fill}
+\begin{tikzpicture}[scale=1.10, transform shape, node distance=7mm and 10mm, >=Latex, every node/.style={font=\small}, block/.style={draw, rounded corners, align=center, minimum width=30mm, minimum height=11mm}, decision/.style={draw, diamond, aspect=2, align=center, inner sep=1pt}, arrow/.style={->, thick}]
+\node[block] (scan) {QR scan or\\authenticated login};
+\node[decision, right=of scan] (auth) {Access\\authorized?};
+\node[block, right=of auth] (limited) {Limited recovery\\profile};
+\node[block, below=of limited] (records) {Permitted health,\\travel, or vet records};
+\node[block, below=of scan] (log) {Access event\\and permission log};
+\draw[arrow] (scan) -- (auth);
+\draw[arrow] (auth) -- node[above]{no} (limited);
+\draw[arrow] (auth) -- node[right]{yes} (records);
+\draw[arrow] (limited) -- (log);
+\draw[arrow] (records) -- (log);
+\end{tikzpicture}
+\\[4mm]{\scriptsize Figure 3: FIG 8: Controlled Pet Passport access flow.}
+\end{center}
+
+\clearpage
+\specheading{OBJECTS OF THE INVENTION}
+\begin{enumerate}
+\item To establish a battery-aware pet wearable that changes location and communication activity in response to geofence state, battery condition, connectivity, and alert state.
+\item To process multi-axis kinetic and physiological data against an individualized baseline and generate local or remote health-related recommendations.
+\item To provide local OLED and buzzer feedback for operating state, battery condition, connectivity, boundary warnings, and owner-initiated recovery modes.
+\item To associate wearable-generated location and health events with a centralized Pet ID and a controlled Pet Passport containing authorized health and travel documents.
+\end{enumerate}
+
+\specheading{DETAIL DESCRIPTION}
+The tracking wearable assembly (100) comprises a unified mechanical and electrical architecture structured into a Central Sensor and Processing Deck (101) and an Autonomous Power Logistics Matrix (102). The physical configuration is enclosed within an impact-resistant structural casing shell. Final outer dimensions, mounting geometry, materials, and clearances are planned embodiments to be selected and validated during prototype development.
+
+The Central Sensor and Processing Deck (101) incorporates an ESP32 NodeMCU Microcontroller (1) serving as the core computational node for handling edge routing protocols. The microcontroller features integrated Wi-Fi and dual-mode Bluetooth arrays, and communicates directly with an MPU6050 Multi-Axis Accelerometer and Gyroscope Module (2) across a physical I2C system bus. The MPU6050 module captures spatial orientation variables and rotational movement arrays across three orthogonal translation and rotation axes at a dynamically regulated sampling frequency ranging from 10Hz to 100Hz. This physical data stream is fed into a hardware processing thread to calculate rolling kinetic metrics and establish a running baseline model of physical activity.
+
+Geospatial coordination tracking is executed via a NEO-6M High-Precision Global Positioning System (GPS) Transceiver Module (3) linked to the primary microcontroller via a hardware UART interface. The GPS module processes real-time location vectors, physical velocity vectors, and timestamp configurations. To maintain maximum power efficiency, the microcontroller core executes a boundary validation loop comparing live coordinates against an encrypted safe-zone matrix stored in solid-state memory. Upon confirming that the device resides within a safe zone, the primary controller shifts the GPS module into an ultra-low-power standby mode, managing localized proximity tracking via low-energy beacon signals. When a boundary breach is validated, the system instantly restores full power to the GPS module and initiates automated cellular emergency broadcast protocols via an integrated modem link.
+
+Visual diagnostics and localized ownership parameters are deployed via an OLED display (4) and buzzer (5) connected to dedicated digital GPIO pins on the processing core. The display frame renders power telemetry, connection metrics, and a device-linked ownership QR tag. The buzzer operates under firmware triggers and executes structured audio profiles for boundary adjustments, system exceptions, or authenticated recovery commands.
+
+The Autonomous Power Logistics Matrix (102) guarantees independent, line-free hardware operation. It utilizes a high-capacity 3.7V 1000mAh Lithium-Ion Rechargeable Battery Cell (6) serving as the primary electrical reservoir. Power management is governed by an inline TP4056 Linear Charge Controller Assembly (7) configured with thermal monitoring, over-current isolation circuits, and explicit low-voltage cutoff boundaries. The raw battery cell output is routed through an MT3608 High-Efficiency Step-Up DC-DC Converter (8) that converts fluctuating cell potentials into a stable 5V VCC distribution rail, driving the processing core, GPS engines, and diagnostic displays without electrical ripple degradation.
+
+An alternate configuration incorporates an Experimental Extension Layer providing advanced physiological and ambient tracking modules. This block includes a MAX30102 PPG Optical Pulse Oximeter and Heart Rate Telemetry Sensor (9) positioned on the interior wall of the casing shell to capture cardiac wave profiles through tissue interfaces. This sensor is paired with a DS18B20 High-Precision Digital Contact Thermistor Module (10) for localized core temperature logs, a BME280 Environmental Multi-Sensor Suite (11) tracking ambient temperature, barometric pressure, and relative humidity, and a VEML7700 Digital Ambient Light Sensor (12) that yields real-time lux metrics to automate display dimming configurations and track diurnal phase changes.
+
+\specheading{DETAIL DESCRIPTION ABOUT DRAWINGS}
+The current explanatory and formal drawings are organized as follows:
+\begin{itemize}
+\item \textbf{FIG. 6} illustrates the layered ANIVIA architecture and event flow from the wearable node through the embedded controller, application/backend, and controlled Pet Passport.
+\item \textbf{FIG. 7} illustrates operating-state transitions responsive to geofence, battery, connectivity, and alert inputs.
+\item \textbf{FIG. 8} illustrates the controlled Pet Passport access flow, including authenticated access, limited recovery information, permission logging, and permitted records.
+\item \textbf{FIG. 9} illustrates the layered system architecture and event flow in a formal drawing sheet.
+\item \textbf{FIG. 10} illustrates operating-state transitions in a formal drawing sheet.
+\item \textbf{FIG. 11} illustrates controlled Pet Passport access in a formal drawing sheet.
+\item \textbf{FIG. 12} illustrates the planned wearable component arrangement. Component values and enclosure dimensions are planned embodiments, not prototype test results.
+\item \textbf{FIG. 13} illustrates exterior and mounting views of the planned wearable housing.
+\item \textbf{FIG. 14} illustrates a supplementary functional arrangement of the wearable components.
+\item \textbf{FIG. 15} illustrates battery-aware sensing, communication, and local-storage control.
+\item \textbf{FIG. 16} illustrates sensor-to-backend data flow with offline synchronization.
+\item \textbf{FIG. 17} illustrates geofence, battery, connectivity, and emergency decision logic.
+\end{itemize}
+
+\includepdf[pages=-]{docs/figures/anivia-formal-drawings.pdf}
+\clearpage
+\includepdf[pages=-]{docs/figures/anivia-detailed-drawings.pdf}
+\clearpage
+
+\specheading{DRAFT PROTECTION THEMES FOR THE COMPLETE SPECIFICATION}
+The following numbered items record the technical protection themes intended for development into formal claims in the complete specification. They are included as drafting material and are not presented as a granted patent or as a final claim set for filing in this provisional draft.
+\begin{enumerate}
+\item An ANIVIA pet wellness wearable system (100) comprising a wearable node having a controller (1), a location sensor (3), an inertial sensor (2), a rechargeable power source (6), a communication interface, and local non-volatile storage; a backend system coupled to the wearable node; and a digital Pet Passport associated with a Pet ID and a Device ID; wherein the controller selects, in an ordered priority sequence, an emergency-tracking state for an emergency condition, a boundary-warning state for a validated boundary condition, an offline-synchronization state for unavailable communication, a safe-zone reduced-tracking state for low battery within a safe zone, or a normal-tracking state otherwise; wherein the selected state changes at least one sensing, location, display, or communication parameter; and wherein the controller creates an event record for association with the digital Pet Passport.
+\item The system of Item 1, wherein the event record includes the Pet ID, Device ID, event type, timestamp, selected operating state, sensor data, sequence number, and synchronization status, and wherein locally stored records are accepted by the backend in sequence order after communication is restored.
+\item The system of Item 2, wherein the backend rejects a record having a sequence number already accepted for the associated Device ID, thereby preventing duplicate synchronization of a locally stored event.
+\item The system of Item 1, wherein the Pet Passport provides role-based access to health records, vaccination records, veterinary documents, travel documents, or lost-pet contact information through an authenticated scan or login flow, and wherein an unauthenticated finder receives only a limited recovery profile.
+\item The system of Item 1, wherein timestamped activity or sensor features calculated over a selected time window are compared with an individualized baseline for the pet, and wherein a deviation produces a wellness prompt containing an observed trend, comparison period, or data-quality indication for owner or veterinary review without issuing a veterinary diagnosis.
+\item The system of Item 1, wherein the controller comprises an ESP32 processing block, the location sensor comprises a GPS module, and the inertial sensor comprises a multi-axis accelerometer and gyroscope, the component selections being planned embodiments and not limitations on the state-control and event-recording relationships.
+\item The system of Item 1, wherein the wearable node includes a display (4) and buzzer (5) that provide local indication of at least an operating state, battery condition, connectivity condition, boundary warning, or recovery mode.
+\item The system of Item 1, wherein the Pet Passport associates accepted wearable events with the Pet ID and Device ID and records access events and permission decisions for the authenticated scan or login flow.
+\end{enumerate}
+
+\specheading{ABSTRACT}
+A power-regulated physical tracking wearable harness (100) is disclosed for advanced animal safety mapping and physiological monitoring. The tracking hardware enclosure contains a Central Sensor and Processing Deck (101) and an Autonomous Power Logistics Matrix (102). The processing deck features an ESP32 NodeMCU Controller (1) linked via an internal bus network to an MPU6050 multi-axis accelerometer/gyroscope module (2) and a NEO-6M high-precision GPS tracking engine (3). Onboard edge loops process real-time kinetic telemetry against rolling behavioral baselines to identify health-related changes. Location update tracking is governed via localized boundary geofencing matrices to reduce active power consumption. Logged diagnostics and real-time alerts are synchronized with a secure backend system architecture that binds raw sensor inputs to a controlled digital pet identity passport layer to reduce data fragmentation across clinical networks.
+
+\end{document}
