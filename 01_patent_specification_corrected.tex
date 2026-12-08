@@ -95,7 +95,7 @@ The following explanatory diagrams illustrate the technical relationships that s
 \end{tikzpicture}
 \\[-1mm]{\scriptsize Figure 1: FIG 6: ANIVIA architecture and event flow.}
 
-\vspace{7mm}
+\vspace{4mm plus 1fill}
 \begin{tikzpicture}[scale=1.15, transform shape, node distance=7mm and 9mm, >=Latex, every node/.style={font=\small}, state/.style={draw, rounded corners, align=center, minimum width=29mm, minimum height=10mm}, arrow/.style={->, thick}]
 \node[state] (safe) {Safe-zone\\reduced tracking};
 \node[state, right=of safe] (normal) {Normal tracking\\scheduled updates};
@@ -112,7 +112,7 @@ The following explanatory diagrams illustrate the technical relationships that s
 \end{tikzpicture}
 \\[-1mm]{\scriptsize Figure 2: FIG 7: Operating-state transition logic controlled by geofence, battery, connectivity, and alert inputs.}
 
-\vspace{12mm}
+\vspace{4mm plus 1fill}
 \begin{tikzpicture}[scale=1.10, transform shape, node distance=7mm and 10mm, >=Latex, every node/.style={font=\small}, block/.style={draw, rounded corners, align=center, minimum width=30mm, minimum height=11mm}, decision/.style={draw, diamond, aspect=2, align=center, inner sep=1pt}, arrow/.style={->, thick}]
 \node[block] (scan) {QR scan or\\authenticated login};
 \node[decision, right=of scan] (auth) {Access\\authorized?};
