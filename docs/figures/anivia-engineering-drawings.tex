@@ -41,31 +41,6 @@
 
 \sheetheader{2}
 \begin{center}
-\begin{tikzpicture}[scale=0.72,transform shape,>=Latex,
-  every node/.style={font=\small},
-  part/.style={draw,align=center,minimum width=35mm,minimum height=18mm},
-  arrow/.style={->,thick}]
-\node[draw,rounded corners,minimum width=112mm,minimum height=118mm] (housing) {};
-\node[part] (battery) {Battery pack\\3.7 V, 1000 mAh\\planned};
-\node[part,above=10mm of battery] (power) {Power regulation\\and protection};
-\node[part,above=10mm of power] (pcb) {Controller PCB\\ESP32 planned};
-\node[part,left=22mm of pcb] (gps) {GPS module\\NEO-6M planned};
-\node[part,right=22mm of pcb] (imu) {Inertial sensor\\MPU6050 planned};
-\node[part,above=10mm of pcb] (ui) {OLED and buzzer\\local interface};
-\draw[arrow] (battery) -- (power);
-\draw[arrow] (power) -- (pcb);
-\draw[arrow] (gps) -- (pcb);
-\draw[arrow] (imu) -- (pcb);
-\draw[arrow] (pcb) -- (ui);
-\node[below=4mm of housing.south] {internal service arrangement; final PCB and clearances: \tbc};
-\end{tikzpicture}
-\end{center}
-\figcaption{FIG. 19 -- Engineering reference arrangement of the PCB, power subsystem, sensors, and user-interface components.}
-\signatureline
-\clearpage
-
-\sheetheader{3}
-\begin{center}
 \begin{tikzpicture}[scale=0.78,transform shape,>=Latex,
   every node/.style={font=\small},
   terminal/.style={draw,rounded corners,align=center,minimum width=38mm,minimum height=18mm},
@@ -85,11 +60,11 @@
 \draw[arrow] (mcu) to[bend left=24] node[right]{state and load control} (reg);
 \end{tikzpicture}
 \end{center}
-\figcaption{FIG. 20 -- Engineering reference power, charging, regulation, and sensor interface architecture.}
+\figcaption{FIG. 19 -- Engineering reference power, charging, regulation, and sensor interface architecture.}
 \signatureline
 \clearpage
 
-\sheetheader{4}
+\sheetheader{3}
 \begin{center}
 \begin{tikzpicture}[scale=0.70,transform shape,>=Latex,
   every node/.style={font=\small},
@@ -110,11 +85,11 @@
 \node[below=13mm of radio] {protocols, message format, retry limits, and authentication method: \tbc};
 \end{tikzpicture}
 \end{center}
-\figcaption{FIG. 21 -- Engineering reference communication, synchronization, and controlled-record interfaces.}
+\figcaption{FIG. 20 -- Engineering reference communication, synchronization, and controlled-record interfaces.}
 \signatureline
 \clearpage
 
-\sheetheader{5}
+\sheetheader{4}
 \begin{center}
 \begin{tikzpicture}[scale=0.76,transform shape,>=Latex,
   every node/.style={font=\small},
@@ -135,7 +110,7 @@
 \draw[arrow] (close) to[bend left=22] (inspect);
 \end{tikzpicture}
 \end{center}
-\figcaption{FIG. 22 -- Engineering reference mounting, charging, service-access, and maintenance sequence.}
+\figcaption{FIG. 21 -- Engineering reference mounting, charging, service-access, and maintenance sequence.}
 \signatureline
 
 \end{document}
