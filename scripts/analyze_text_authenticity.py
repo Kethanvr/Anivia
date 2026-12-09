@@ -66,6 +66,25 @@ def extract_text(path: Path) -> str:
     return strip_tex(raw) if path.suffix.lower() == ".tex" else normalize_text(raw)
 
 
+def extract_content_only(path: Path) -> str:
+    """Extract substantive prose from a LaTeX source, excluding front matter and figures."""
+    if path.suffix.lower() != ".tex":
+        raise ValueError("--content-only currently supports .tex input only")
+    raw = path.read_text(encoding="utf-8")
+    if "\\begin{document}" in raw:
+        raw = raw.split("\\begin{document}", 1)[1]
+    if "\\end{document}" in raw:
+        raw = raw.rsplit("\\end{document}", 1)[0]
+    raw = re.sub(r"(?s)\\begin\{center\}.*?\\end\{center\}", "", raw)
+    raw = re.sub(r"(?s)\\specheading\{1\. TITLE OF THE INVENTION\}.*?(?=\\specheading\{FIELD OF INVENTION\})", "", raw)
+    raw = re.sub(r"(?s)\\specheading\{2\. APPLICANT\(S\)\}.*?(?=\\specheading\{FIELD OF INVENTION\})", "", raw)
+    raw = re.sub(r"(?s)\\specheading\{3\. PREAMBLE TO THE DESCRIPTION\}.*?(?=\\specheading\{FIELD OF INVENTION\})", "", raw)
+    raw = re.sub(r"(?s)\\textbf\{1\. TITLE OF THE INVENTION\}.*?(?=\\textbf\{2\. ABSTRACT OF THE INVENTION\})", "", raw)
+    raw = re.sub(r"(?s)\\specheading\{TECHNICAL FIGURES\}.*?\\clearpage", "", raw)
+    raw = re.sub(r"(?s)\\includepdf\s*(?:\[[^]]*\])?\s*\{[^}]*\}", "", raw)
+    return strip_tex(raw)
+
+
 def normalize_text(text: str) -> str:
     text = text.replace("\u00a0", " ")
     text = re.sub(r"[ \t]+", " ", text)
@@ -150,6 +169,26 @@ def write_review_copy(path: Path, source: Path, text: str, flags: dict[str, Any]
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def write_content_markdown(path: Path, source: Path, text: str) -> int:
+    word_count = len(re.findall(r"[A-Za-z][A-Za-z'-]*", text))
+    path.write_text(
+        "\n".join(
+            [
+                f"# Content-only text: `{source.name}`",
+                "",
+                "This is an extracted review copy. Title, applicant/front matter, LaTeX figure source, and formatting commands were excluded. The source file was not changed.",
+                "",
+                f"**Total words:** {word_count}",
+                "",
+                text,
+                "",
+            ]
+        ),
+        encoding="utf-8",
+    )
+    return word_count
+
+
 def write_markdown(path: Path, source: Path, detector: dict[str, Any], flags: dict[str, Any]) -> None:
     lines = [f"# Text review: `{source.name}`", "", "This report is a review aid. It is not an authorship determination.", ""]
     if detector.get("status") == "ok":
@@ -184,6 +223,7 @@ def main() -> int:
     parser.add_argument("files", nargs="+", type=Path, help=".tex, .pdf, or plain-text files")
     parser.add_argument("--output-dir", type=Path, default=Path("text_review"), help="Directory for reports and review copies")
     parser.add_argument("--detector-root", type=Path, default=Path("ai-text-detector"), help="Cloned ai-text-detector repository")
+    parser.add_argument("--content-only", action="store_true", help="Also create a Markdown copy containing substantive .tex prose and its word count")
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
@@ -198,6 +238,10 @@ def main() -> int:
         (args.output_dir / f"{source.stem}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         write_markdown(args.output_dir / f"{source.stem}.md", source, detector, flags)
         write_review_copy(args.output_dir / f"{source.stem}.review.txt", source, text, flags)
+        if args.content_only:
+            content_text = extract_content_only(source)
+            content_words = write_content_markdown(args.output_dir / f"{source.stem}.content.md", source, content_text)
+            print(f"{source.name}: content-only words={content_words}")
         print(f"{source.name}: {detector.get('verdict', detector.get('status'))} ({detector.get('score', 'n/a')}/100)")
     return 0
 
