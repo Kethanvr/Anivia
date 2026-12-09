@@ -171,21 +171,7 @@ def write_review_copy(path: Path, source: Path, text: str, flags: dict[str, Any]
 
 def write_content_markdown(path: Path, source: Path, text: str) -> int:
     word_count = len(re.findall(r"[A-Za-z][A-Za-z'-]*", text))
-    path.write_text(
-        "\n".join(
-            [
-                f"# Content-only text: `{source.name}`",
-                "",
-                "This is an extracted review copy. Title, applicant/front matter, LaTeX figure source, and formatting commands were excluded. The source file was not changed.",
-                "",
-                f"**Total words:** {word_count}",
-                "",
-                text,
-                "",
-            ]
-        ),
-        encoding="utf-8",
-    )
+    path.write_text(text.rstrip() + "\n", encoding="utf-8")
     return word_count
 
 
