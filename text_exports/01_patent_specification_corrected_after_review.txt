@@ -47,16 +47,17 @@ digital Pet Passport.
 
 SUMMARY OF INVENTION
 
-The invention provides a wearable system for location tracking, movement sensing, battery
-management, and digital pet records. The system is organized into three functional areas:
-Anivia Track, Anivia Sense, and Anivia Passport.
+At its center, the invention is a wearable system for location tracking, movement sensing, battery
+management, and digital pet records. Three functional areas organize the system: Anivia Track,
+Anivia Sense, and Anivia Passport.
 
 
                                                  1
-The wearable includes a Central Sensor and Processing Deck (101) and an Autonomous Power
-Logistics Matrix (102). A controller compares location results with a stored safe-zone definition
-and changes location or communication activity when the operating condition changes. The
-safe-zone definition may be protected in the device’s non-volatile storage.
+The physical assembly includes a Central Sensor and Processing Deck (101) and an Au-
+tonomous Power Logistics Matrix (102). A controller compares location results with a stored
+safe-zone definition, then changes location or communication activity when the operating
+condition changes. The safe-zone definition may be protected in the device’s non-volatile
+storage.
 The wearable can also record multi-axis acceleration, orientation, temperature, and other
 optional sensor values. The application or backend can compare those values with an individu-
 alized baseline and send a non-diagnostic prompt for owner or veterinary review. Authenticated
@@ -65,12 +66,12 @@ permitted for the relevant user role.
 
 SYSTEM ARCHITECTURE AND OPERATING MODES
 
-The system has four cooperating layers: a wearable hardware layer, an embedded firmware
-layer, an application and backend layer, and an ANIVIA Pet Passport layer. The wearable collects
-location, movement, temperature, and optional physiological data. The firmware controls the
-sensors, operating states, local storage, display, and buzzer. The application and backend
-provide tracking, alerts, trends, and document management. The Pet Passport associates a Pet
-ID with a Device ID and with the health, identity, and travel records permitted for each user role.
+Four layers cooperate in the system: wearable hardware, embedded firmware, the application
+and backend, and the ANIVIA Pet Passport. The wearable collects location, movement, temper-
+ature, and optional physiological data. Firmware controls the sensors, operating states, local
+storage, display, and buzzer. The application and backend provide tracking, alerts, trends, and
+document management. A Pet ID and Device ID connect the Pet Passport with the health,
+identity, and travel records permitted for each user role.
 The controller selects an operating state from geofence status, battery condition, connectivity,
 and alert conditions. In a safe-zone state it reduces location and communication activity while
 continuing selected sensor checks. In a normal-tracking state it sends scheduled location
@@ -83,11 +84,11 @@ contains or supports the controller, sensors, power circuit, battery, display, a
 
 ANIVIA PET PASSPORT AND CONTROLLED ACCESS
 
-The ANIVIA Pet Passport is a digital identity record associated with the animal; it is not limited
-to a printed QR code. Each record can contain a Pet ID, a linked Device ID, an owner account,
-and configurable access roles. The record may include medical history, vaccination records,
-medication and allergy information, sensor summaries, location and travel history, veterinary
-records, and travel certificates.
+The ANIVIA Pet Passport is a digital identity record associated with the animal, rather than a
+printed QR code alone. A record can contain a Pet ID, a linked Device ID, an owner account,
+and configurable access roles. It may include medical history, vaccination records, medication
+and allergy information, sensor summaries, location and travel history, veterinary records, and
+travel certificates.
 A QR code on the wearable or on an associated identity tag can provide an entry point to the Pet
 Passport. A public scan can expose limited recovery information, while health and travel records
 require authenticated access. Owners, family members, veterinarians, and travel authorities
@@ -96,16 +97,15 @@ activate a limited lost-pet profile without exposing the complete medical record
 
 AI-ASSISTED HEALTH RECOMMENDATIONS
 
-The application and backend may analyze a pet’s sensor history against a baseline built from
-that pet’s activity and health trends. The system may identify reduced activity, unusual rest
-duration, or a sustained temperature trend and generate an explanatory recommendation for
-review by the owner or a veterinarian. The recommendation supports early review and is not a
-veterinary diagnosis.
+The application and backend may compare a pet’s sensor history with a baseline built from
+that pet’s activity and health trends. Reduced activity, unusual rest duration, or a sustained
+temperature trend may produce an explanatory recommendation for review by the owner or a
+veterinarian. The recommendation supports early review and is not a veterinary diagnosis.
 
 TECHNICAL OPERATION AND EVENT RECORDING
 
 
-                                                2
+                                               2
 During each operating cycle, the controller receives a location result, battery state, communica-
 tion state, alert state, and timestamp. It evaluates these inputs in a defined order. An emergency
 alert has first priority. A validated boundary breach has second priority. Loss of communication
@@ -113,14 +113,13 @@ selects offline synchronization. Low battery inside a safe zone selects reduced 
 of those conditions applies, the controller selects normal tracking. The selected state controls at
 least one of the GPS sampling interval, wireless transmission interval, sensor sampling interval,
 display status, or buzzer status.
-Each event record contains the Pet ID, Device ID, event type, timestamp, selected operating
-state, relevant sensor values, and synchronization status. When communication is unavailable,
-the controller stores the event in local non-volatile memory with a sequence number. When
-communication returns, the backend accepts records in sequence order, rejects a sequence
-number already accepted for the Device ID, and associates accepted records with the Pet
-Passport. The event structure therefore records the state transition together with the sensor
-data without relying on a generic GPS location or a generic health value as the technical
-distinction.
+Each event record contains the Pet ID, Device ID, event type, timestamp, selected operating state,
+relevant sensor values, and synchronization status. During communication loss, the controller
+stores the event in local non-volatile memory with a sequence number. After communication
+returns, the backend accepts records in sequence order, rejects a sequence number already
+accepted for the Device ID, and associates accepted records with the Pet Passport. This
+structure records the state transition with the sensor data; a generic GPS location or health
+value is not the technical distinction.
 Technical distinction. The proposed protection is not based on GPS, sensors, a pet collar, QR
 identification, or health records considered separately. It is based on their defined relationship.
 The controller gives priority to emergency and boundary conditions, selects local sequence
@@ -196,10 +195,11 @@ black-and-white drawing sheets for the planned embodiment are appended below.
 
 DETAIL DESCRIPTION
 
-The tracking wearable assembly (100) includes a Central Sensor and Processing Deck (101)
-and an Autonomous Power Logistics Matrix (102). The assembly is enclosed in a casing suitable
-for attachment to a pet. The outer dimensions, mounting geometry, materials, and clearances
-are planned embodiments to be selected and checked during prototype development.
+One implementation of the tracking wearable assembly (100) uses a Central Sensor and
+Processing Deck (101) together with an Autonomous Power Logistics Matrix (102). The
+assembly is enclosed in a casing suitable for attachment to a pet. Outer dimensions, mounting
+geometry, materials, and clearances are planned embodiments to be selected and checked
+during prototype development.
 The Central Sensor and Processing Deck (101) can include an ESP32 NodeMCU microcontroller
 (1) as the processing node. The microcontroller can communicate with an MPU6050 multi-axis
 accelerometer and gyroscope module (2) over an I2C bus. The MPU6050 module captures
@@ -232,10 +232,10 @@ event-recording relationships described above.
 
 DETAIL DESCRIPTION ABOUT DRAWINGS
 
-The explanatory and formal drawings are organized as follows:
 
                                                 5
-• FIG. 6 shows the layered ANIVIA architecture and event flow from the wearable node through
+The explanatory and formal drawings are organized as follows:
+• FIG. 6 shows the layered ANIVIA architecture and event flow from the wearable node through
   the embedded controller, application/backend, and controlled Pet Passport.
 • FIG. 7 shows operating-state transitions responsive to geofence, battery, connectivity, and
   alert inputs.
