@@ -38,6 +38,7 @@ def strip_tex(text: str) -> str:
     """Extract an approximate readable copy from a LaTeX source file."""
     text = re.sub(r"(?m)^\s*%.*$", "", text)
     text = re.sub(r"\\begin\{document\}|\\end\{document\}", "\n", text)
+    text = re.sub(r"\\(?:begin|end)\{[^}]*\}", "", text)
     text = re.sub(r"\\(documentclass|usepackage|usetikzlibrary)\s*(?:\[[^]]*\])?\s*\{[^}]*\}", "", text)
     text = re.sub(r"\\includepdf\s*(?:\[[^]]*\])?\s*\{[^}]*\}", "", text)
     text = re.sub(r"\\href\{[^}]*\}\{([^}]*)\}", r"\1", text)
@@ -210,9 +211,11 @@ def main() -> int:
     parser.add_argument("--output-dir", type=Path, default=Path("text_review"), help="Directory for reports and review copies")
     parser.add_argument("--detector-root", type=Path, default=Path("ai-text-detector"), help="Cloned ai-text-detector repository")
     parser.add_argument("--content-only", action="store_true", help="Also create a Markdown copy containing substantive .tex prose and its word count")
+    parser.add_argument("--combined-content-output", type=Path, help="Write all content-only text into one pure-text Markdown file")
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
+    combined_content: list[str] = []
     for source in args.files:
         source = source.resolve()
         text = extract_text(source)
@@ -227,8 +230,14 @@ def main() -> int:
         if args.content_only:
             content_text = extract_content_only(source)
             content_words = write_content_markdown(args.output_dir / f"{source.stem}.content.md", source, content_text)
+            combined_content.append(content_text)
             print(f"{source.name}: content-only words={content_words}")
         print(f"{source.name}: {detector.get('verdict', detector.get('status'))} ({detector.get('score', 'n/a')}/100)")
+    if args.combined_content_output:
+        if not args.content_only:
+            parser.error("--combined-content-output requires --content-only")
+        args.combined_content_output.parent.mkdir(parents=True, exist_ok=True)
+        args.combined_content_output.write_text("\n\n".join(combined_content).rstrip() + "\n", encoding="utf-8")
     return 0
 
 
