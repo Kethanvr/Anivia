@@ -38,18 +38,18 @@ Sensor readings can also be difficult to interpret without a record of the indiv
 activity and rest patterns. A change in movement, rest, or temperature may provide an early
 prompt for review, but it should be presented with its comparison period and data quality rather
 than as a diagnosis.
-Records are often spread across separate applications, messages, and paper documents. This
-fragmentation makes it harder to use a location or sensor event together with the animal’s identity,
-medical records, or travel documents. The disclosed system addresses this by selecting a
-tracking state from geofence, battery, connectivity, and alert conditions, recording events locally
-when communication is unavailable, and associating accepted events with a role-controlled
-digital Pet Passport.
+Records often sit in separate applications, messages, or paper documents. As a result, a
+location or sensor event is difficult to use alongside the animal’s identity, medical records,
+and travel documents. The disclosed system connects these functions by selecting a tracking
+state from geofence, battery, connectivity, and alert conditions, recording events locally when
+communication is unavailable, and associating accepted events with a role-controlled digital Pet
+Passport.
 
 SUMMARY OF INVENTION
 
-At its center, the invention is a wearable system for location tracking, movement sensing, battery
-management, and digital pet records. Three functional areas organize the system: Anivia Track,
-Anivia Sense, and Anivia Passport.
+The invention is a wearable system for location tracking, movement sensing, battery manage-
+ment, and digital pet records. Its functions are organized into three areas: Anivia Track, Anivia
+Sense, and Anivia Passport.
 
 
                                                  1
@@ -58,27 +58,27 @@ tonomous Power Logistics Matrix (102). A controller compares location results wi
 safe-zone definition, then changes location or communication activity when the operating
 condition changes. The safe-zone definition may be protected in the device’s non-volatile
 storage.
-The wearable can also record multi-axis acceleration, orientation, temperature, and other
-optional sensor values. The application or backend can compare those values with an individu-
-alized baseline and send a non-diagnostic prompt for owner or veterinary review. Authenticated
-device communication links the resulting events to a Pet Passport containing the records
-permitted for the relevant user role.
+Multi-axis acceleration, orientation, temperature, and other optional sensor values can also be
+recorded. The application or backend may compare them with an individualized baseline and
+send a non-diagnostic prompt for owner or veterinary review. Authenticated device communica-
+tion then links the resulting events to a Pet Passport containing the records permitted for the
+relevant user role.
 
 SYSTEM ARCHITECTURE AND OPERATING MODES
 
-Four layers cooperate in the system: wearable hardware, embedded firmware, the application
-and backend, and the ANIVIA Pet Passport. The wearable collects location, movement, temper-
-ature, and optional physiological data. Firmware controls the sensors, operating states, local
-storage, display, and buzzer. The application and backend provide tracking, alerts, trends, and
-document management. A Pet ID and Device ID connect the Pet Passport with the health,
-identity, and travel records permitted for each user role.
-The controller selects an operating state from geofence status, battery condition, connectivity,
-and alert conditions. In a safe-zone state it reduces location and communication activity while
-continuing selected sensor checks. In a normal-tracking state it sends scheduled location
-and activity events. In a boundary-warning state it increases location sampling and generates
-local and remote alerts. In an emergency-tracking state it prioritizes location updates and alert
-delivery. In an offline state it stores timestamped events locally and synchronizes them after
-communication returns.
+The system has four cooperating layers: wearable hardware, embedded firmware, the applica-
+tion and backend, and the ANIVIA Pet Passport. Location, movement, temperature, and optional
+physiological data are collected by the wearable. Firmware manages the sensors, operating
+states, local storage, display, and buzzer, while the application and backend provide tracking,
+alerts, trends, and document management. A Pet ID and Device ID connect the Pet Passport
+with the health, identity, and travel records permitted for each user role.
+Operating-state selection uses geofence status, battery condition, connectivity, and alert con-
+ditions. In a safe-zone state, the system reduces location and communication activity while
+continuing selected sensor checks. A normal-tracking state sends scheduled location and
+activity events. When a boundary-warning state is active, location sampling increases and local
+and remote alerts are generated. An emergency-tracking state prioritizes location updates and
+alert delivery, whereas an offline state stores timestamped events locally until communication
+returns.
 Reference numeral 100 denotes the outer housing of the ANIVIA wearable device, which
 contains or supports the controller, sensors, power circuit, battery, display, and buzzer.
 
@@ -97,10 +97,10 @@ activate a limited lost-pet profile without exposing the complete medical record
 
 AI-ASSISTED HEALTH RECOMMENDATIONS
 
-The application and backend may compare a pet’s sensor history with a baseline built from
-that pet’s activity and health trends. Reduced activity, unusual rest duration, or a sustained
-temperature trend may produce an explanatory recommendation for review by the owner or a
-veterinarian. The recommendation supports early review and is not a veterinary diagnosis.
+Sensor history may be compared with a baseline built from the pet’s activity and health trends.
+Reduced activity, unusual rest duration, or a sustained temperature trend may produce an
+explanatory recommendation for review by the owner or a veterinarian. This recommendation
+supports early review and is not a veterinary diagnosis.
 
 TECHNICAL OPERATION AND EVENT RECORDING
 

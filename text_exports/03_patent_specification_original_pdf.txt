@@ -4,19 +4,20 @@
 ANIVIA – Battery-Aware Pet Wellness Wearable with Digital Pet Passport
 2. ABSTRACT OF THE INVENTION
 The invention concerns a wearable wellness and tracking system for domestic companion animals, including dogs
-and cats. Its controller, location module, movement sensor, and optional physiological sensors support event
-recording, operating-state selection, and communication with connected digital devices.
+and cats. A controller coordinates the location module, movement sensor, and optional physiological sensors to
+record events, select operating states, and communicate with connected digital devices.
 The associated digital profile may contain medical history, vaccination details, veterinary documents, and travel
-documents. A geofence condition may change the tracking state and produce an alert. A QR scan or authenticated
-login provides controlled access to the Pet Passport. The proposed combination lies in the relationship between
-wearable state control, recorded sensor and location events, and role-controlled digital pet records.
+documents. A geofence condition can change the tracking state and produce an alert, while a QR scan or
+authenticated login provides controlled access to the Pet Passport. The proposed combination lies in the
+relationship among wearable state control, recorded sensor and location events, and role-controlled digital pet
+records.
 3. PRIOR ART BACKGROUND AND COMPARATIVE NOVELTY
-The table below summarizes the related references and the proposed technical distinctions.
-Direct pet references are separated from secondary animal or livestock references. The latter are included
-because they disclose concepts that may transfer to a pet wearable, including animal-worn sensing, identification,
-movement analysis, and low-power operation. Indian publications, student projects, and technical literature are
-listed separately. Patent counsel must check their publication dates, public availability, and legal status against
-ANIVIA’s filing or priority date.
+The following table summarizes related references and identifies the proposed technical distinctions.
+Direct pet references are separated from secondary animal or livestock references. The secondary references
+are included because they disclose concepts that may transfer to a pet wearable, such as animal-worn sensing,
+identification, movement analysis, and low-power operation. Indian publications, student projects, and technical
+literature are listed separately. Patent counsel must check publication dates, public availability, and legal status
+against ANIVIA’s filing or priority date.
 Proposed technical distinction. The comparison does not assert that GPS, sensors, a pet collar, QR identification,
 health records, or a digital database are individually new. The proposed distinction is their defined relationship.
 The controller evaluates, in order, an emergency condition, a validated boundary breach, communication loss,
@@ -34,7 +35,7 @@ path. Patentability and final protection scope require claim-level review by qua
             Secondary ani-            Monitoring Using Long Range           identification, temperature monitoring, movement
             mal/livestock reference   RFID and Temperature Monitor-         thresholds, and remote alerts are known. ANIVIA
                                       ing.                                  therefore relies on the specific geofence and battery
-                                      The patent describes a                state sequence, offline event handling, and controlled
+                                      This reference describes a            state sequence, offline event handling, and controlled
                                       microcontroller-controlled ani-       Pet Passport linkage rather than on those generic
                                       mal tag using a low-power long-       functions.
                                       range RFID transceiver, inductively
@@ -45,21 +46,21 @@ path. Patentability and final protection scope require claim-level review by qua
   2         CA2916355A1               Non-invasive automatic monitor-       The listed reference does not disclose the proposed
                                       ing of pet animal’s core tempera-     ordered geofence-and-battery state sequence,
                                       ture.                                 sequence-numbered offline synchronization with
-                                      The patent describes a system         duplicate rejection, or role-controlled Pet Passport.
-                                      for monitoring a pet’s core body      ANIVIA does not rely on temperature sensing alone as
-                                      temperature using skin temper-        its distinction.
-                                      ature, surrounding temperature,
-                                      and activity measurements. It
-                                      uses temperature sensors and an
-                                      accelerometer to collect data for
-                                      temperature analysis.
+                                      Its system monitors a pet’s core      duplicate rejection, or role-controlled Pet Passport.
+                                      body temperature using skin tem-      ANIVIA does not rely on temperature sensing alone as
+                                      perature, surrounding tempera-        its distinction.
+                                      ture, and activity measurements.
+                                      Temperature sensors and an ac-
+                                      celerometer collect data for tem-
+                                      perature analysis.
   3         US11564572B2              Round-the-clock monitoring of         Multiple health sensors are not, by themselves, the
             Google Patents            an animal’s health status.            proposed distinction. ANIVIA relies on the ordered
-                                      The patent describes an animal-       state controller, local sequence-numbered handling
-                                      worn harness containing multiple      during communication loss, and authenticated Pet
-                                      sensors that collect health mea-      Passport access with role-specific permissions.
-                                      surements and transmit them to a
-                                      mobile device or remote server.
+                                      The disclosure concerns an            state controller, local sequence-numbered handling
+                                      animal-worn harness contain-          during communication loss, and authenticated Pet
+                                      ing multiple sensors that collect     Passport access with role-specific permissions.
+                                      health measurements and transmit
+                                      them to a mobile device or remote
+                                      server.
 
 
 
@@ -69,10 +70,10 @@ path. Patentability and final protection scope require claim-level review by qua
                                Invention and Salient Points             Existing Invention
 4        WO2019132803A2        Health monitoring and tracking           The proposed distinction is not the sensor list. It is
          Google Patents        system for animals.                      the relationship between state-dependent sampling
-                               The patent describes animal              or communication, ordered offline synchronization,
-                               health monitoring using multi-           and Pet Passport permissions for health and travel
-                               ple sensors, wireless sensor units,      records.
-                               and a processor.
+                               The reference uses multiple sen-         or communication, ordered offline synchronization,
+                               sors, wireless sensor units, and a       and Pet Passport permissions for health and travel
+                               processor for animal health moni-        records.
+                               toring.
 5        US10045511B1          Cattle and Other Veterinary              This is a livestock-focused reference, but it overlaps
          Google Patents        Monitoring.                              with the proposed sensor, identity, GPS, power, dis-
          Secondary livestock   The patent describes animal tags         play, alert, and activity functions. ANIVIA must there-
